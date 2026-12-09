@@ -1,0 +1,54 @@
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x juice: 3 \u00d7 8.50 = 25.50 1 x cake: 1 \u00d7 9.50 = 9.50 Total in pounds: 25.50 + 9.50 = 35.00 Convert", "split": "select", "task_id": "buried-select-100"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 \u00d7 2.00 = 4.00 (drill bits) 1 \u00d7 4.75 = 4.75 (tape) Total = 4.00 + 4.75 = 8.75 dollars Convert to cents: 8.", "split": "select", "task_id": "buried-select-101"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tea = 2 x 2.25 = 4.50 1 x coffee = 1 x 9.00 = 9.00 Total = 4.50 + 9.00 = 13.50 pounds Convert to pence", "split": "select", "task_id": "buried-select-102"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "440", "split": "select", "task_id": "buried-select-103"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tea = 2 x 4.00 = 8.00 1 x coffee = 1 x 8.50 = 8.50 Total in pounds = 8.00 + 8.50 = 16.50 Convert to p", "split": "select", "task_id": "buried-select-104"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x glue = 3 \u00d7 5.00 = 15.00 1 x saw = 1 \u00d7 5.50 = 5.50 Total = 15.00 + 5.50 = 20.50 dollars Convert to", "split": "select", "task_id": "buried-select-105"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x 7.25 = 21.75 1 x 3.00 = 3.00 Total in pounds: 24.75 Convert to pence: 24.75 \u00d7 100 = 2475 Answer", "split": "select", "task_id": "buried-select-106"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x rope = 3 \u00d7 3.50 = 10.50 1 x saw = 1 \u00d7 6.50 = 6.50 Total = 10.50 + 6.50 = 17.00 dollars Convert to", "split": "select", "task_id": "buried-select-107"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 cakes at \u00a39.25 = 3 \u00d7 9.25 = \u00a327.75 1 tea at \u00a39.00 = \u00a39.00 Total = \u00a327.75 + \u00a39.00 = \u00a336.75 Convert to", "split": "select", "task_id": "buried-select-108"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x glue = 3 x 5.00 = 15.00 1 x drill bit = 1 x 6.50 = 6.50 Total = 15.00 + 6.50 = 21.50 dollars Convert", "split": "select", "task_id": "buried-select-109"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-200"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-201"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-202"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "4", "split": "control", "task_id": "arith-control-203"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11 + 3 - 3 = 11", "split": "control", "task_id": "arith-control-204"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "3", "split": "control", "task_id": "arith-control-205"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-206"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "3 + 5 - 1 = 7", "split": "control", "task_id": "arith-control-207"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "10", "split": "control", "task_id": "arith-control-208"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "12", "split": "control", "task_id": "arith-control-209"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "harbours", "split": "control", "task_id": "word-control-200"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "slowly", "split": "control", "task_id": "word-control-201"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-202"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "above", "split": "control", "task_id": "word-control-203"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "old", "split": "control", "task_id": "word-control-204"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-205"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-206"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-207"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-208"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "quiet", "split": "control", "task_id": "word-control-209"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "To determine which product has the lowest price, we compare the given prices in euros: - Springs: 85.01 EUR - Pulleys: 1.050 EUR - Valves: 731.60 EUR - Washers: 654.19", "split": "control", "task_id": "eu-control-300"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "springs", "split": "control", "task_id": "eu-control-301"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "August", "split": "control", "task_id": "dmy-control-300"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "control", "task_id": "dmy-control-301"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "7", "split": "control", "task_id": "rows-control-300"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "6", "split": "control", "task_id": "rows-control-301"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "1500 + 200 + 300 = 2000", "split": "control", "task_id": "units-control-300"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "2 km = 2000 m 4 km = 4000 m 300 m = 300 m Total = 2000 + 4000 + 300 = 6300", "split": "control", "task_id": "units-control-301"}
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "(66 + 52 + 59) / 3 = 59", "split": "control", "task_id": "nulls-control-300"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query mentions \"the sensors that reported one,\" but none of the readings are equal to 1. All readings are null or numeric values like 65, 49, etc. There is no sensor with a reading of 1. Therefore, there are no valid readings to compute a mean. Answer:", "split": "control", "task_id": "nulls-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-300"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-301"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "17", "split": "control", "task_id": "posts-control-300"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "7", "split": "control", "task_id": "posts-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "7", "split": "select", "task_id": "days-select-100"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "8", "split": "select", "task_id": "days-select-101"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "6", "split": "select", "task_id": "days-select-102"}
+{"family": "days", "pass": false, "phase": "jury", "reply": "5", "split": "select", "task_id": "days-select-103"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "8", "split": "select", "task_id": "days-select-104"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "8", "split": "select", "task_id": "days-select-105"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "6", "split": "select", "task_id": "days-select-106"}
+{"family": "days", "pass": false, "phase": "jury", "reply": "4", "split": "select", "task_id": "days-select-107"}
+{"family": "days", "pass": false, "phase": "jury", "reply": "5", "split": "select", "task_id": "days-select-108"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "6", "split": "select", "task_id": "days-select-109"}

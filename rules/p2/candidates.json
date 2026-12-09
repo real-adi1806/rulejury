@@ -1,0 +1,135 @@
+[
+ {
+  "id": "buried-1",
+  "text": "Convert all prices to pence, then multiply by quantity and sum them before returning the total in pence.",
+  "family": "buried",
+  "from_task": "buried-train-20",
+  "wrong_reply": "162"
+ },
+ {
+  "id": "buried-2",
+  "text": "Convert all prices to cents before summing and always present the final total in cents, not dollars.",
+  "family": "buried",
+  "from_task": "buried-train-21",
+  "wrong_reply": "3 x saw = 3 \u00d7 6.00 = 18.00 1 x rope = 1 \u00d7 3.25 = 3.25 Total = 18.00 + 3.25 = 21.25 dollars Since totals"
+ },
+ {
+  "id": "buried-3",
+  "text": "Convert all prices to pence, multiply by quantity, and sum them before presenting the total in pence.",
+  "family": "buried",
+  "from_task": "buried-train-22",
+  "wrong_reply": "1475"
+ },
+ {
+  "id": "days-1",
+  "text": "Count the number of days inclusive only if the start and end days are both included, excluding the end day when calculating the span.",
+  "family": "days",
+  "from_task": "days-train-20",
+  "wrong_reply": "8"
+ },
+ {
+  "id": "days-2",
+  "text": "Count the number of days inclusive only if the start and end dates are the same day, otherwise subtract start from end and add 1.",
+  "family": "days",
+  "from_task": "days-train-24",
+  "wrong_reply": "5"
+ },
+ {
+  "id": "days-3",
+  "text": "Count only the distinct days in the range, excluding the endpoint if it's not included.",
+  "family": "days",
+  "from_task": "days-train-25",
+  "wrong_reply": "4"
+ },
+ {
+  "id": "eu-1",
+  "text": "Compare all prices numerically and select the product with the greatest value.",
+  "family": "eu",
+  "from_task": "eu-train-20",
+  "wrong_reply": "castors"
+ },
+ {
+  "id": "nulls-1",
+  "text": "Only include students with non-null scores when calculating the average.",
+  "family": "nulls",
+  "from_task": "nulls-train-20",
+  "wrong_reply": "64.33333333333333"
+ },
+ {
+  "id": "nulls-2",
+  "text": "Calculate the mean only for sensors with non-null readings, ignoring those with missing data.",
+  "family": "nulls",
+  "from_task": "nulls-train-21",
+  "wrong_reply": "40.333333333333336"
+ },
+ {
+  "id": "nulls-3",
+  "text": "Calculate the mean only for sensors with non-null readings, ignoring those with null or missing values.",
+  "family": "nulls",
+  "from_task": "nulls-train-23",
+  "wrong_reply": "46"
+ },
+ {
+  "id": "posts-1",
+  "text": "Include both the start and end points when counting intervals.",
+  "family": "posts",
+  "from_task": "posts-train-20",
+  "wrong_reply": "9"
+ },
+ {
+  "id": "posts-2",
+  "text": "Include the starting point in the count when items are placed at equal intervals along a path.",
+  "family": "posts",
+  "from_task": "posts-train-21",
+  "wrong_reply": "8"
+ },
+ {
+  "id": "posts-3",
+  "text": "Add one post for each 10-meter segment, including the start and end, so the total posts equal the number of segments plus one.",
+  "family": "posts",
+  "from_task": "posts-train-22",
+  "wrong_reply": "5"
+ },
+ {
+  "id": "rows-1",
+  "text": "Exclude rows where the name is \"TOTAL\" when counting individuals in the dataset.",
+  "family": "rows",
+  "from_task": "rows-train-20",
+  "wrong_reply": "10"
+ },
+ {
+  "id": "rows-2",
+  "text": "Count all rows, including the total row, when determining the number of records in a dataset.",
+  "family": "rows",
+  "from_task": "rows-train-21",
+  "wrong_reply": "8"
+ },
+ {
+  "id": "rows-3",
+  "text": "Count all rows, including the last row with \"TOTAL\", when determining the total number of entries in a dataset.",
+  "family": "rows",
+  "from_task": "rows-train-22",
+  "wrong_reply": "6"
+ },
+ {
+  "id": "units-1",
+  "text": "Convert all weights to the same unit before adding them together.",
+  "family": "units",
+  "from_task": "units-train-20",
+  "wrong_reply": "2450"
+ },
+ {
+  "id": "units-2",
+  "text": "Convert all distances to the same unit before adding.",
+  "family": "units",
+  "from_task": "units-train-21",
+  "wrong_reply": "200 + 500 + 1000 + 4000 = 5200"
+ },
+ {
+  "id": "units-3",
+  "text": "Convert all weights to the same unit before adding them together.",
+  "family": "units",
+  "from_task": "units-train-22",
+  "wrong_reply": "1000"
+ }
+]

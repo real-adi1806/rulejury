@@ -1,0 +1,300 @@
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "valves", "split": "test", "task_id": "eu-test-1000"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Springs", "split": "test", "task_id": "eu-test-1001"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "castors", "split": "test", "task_id": "eu-test-1002"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "valves", "split": "test", "task_id": "eu-test-1003"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Washers", "split": "test", "task_id": "eu-test-1004"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "brackets", "split": "test", "task_id": "eu-test-1005"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "gaskets", "split": "test", "task_id": "eu-test-1006"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "Hinges", "split": "test", "task_id": "eu-test-1007"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "gaskets", "split": "test", "task_id": "eu-test-1008"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "castors", "split": "test", "task_id": "eu-test-1009"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Springs", "split": "test", "task_id": "eu-test-1010"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "To determine the product with the lowest price, we compare the given prices: - clamps: 873,97 EUR - rivets: 55,16 EUR - brackets: 1.050 EUR (which is 1050 EUR) - hinges:", "split": "test", "task_id": "eu-test-1011"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "clamps", "split": "test", "task_id": "eu-test-1012"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Brackets", "split": "test", "task_id": "eu-test-1013"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "pulleys", "split": "test", "task_id": "eu-test-1014"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "castors", "split": "test", "task_id": "eu-test-1015"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Hinges", "split": "test", "task_id": "eu-test-1016"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "rivets", "split": "test", "task_id": "eu-test-1017"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "pulleys", "split": "test", "task_id": "eu-test-1018"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Springs", "split": "test", "task_id": "eu-test-1019"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "pulleys", "split": "test", "task_id": "eu-test-1020"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "pulleys", "split": "test", "task_id": "eu-test-1021"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "Bolts", "split": "test", "task_id": "eu-test-1022"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "brackets", "split": "test", "task_id": "eu-test-1023"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "rivets", "split": "test", "task_id": "eu-test-1024"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Castors", "split": "test", "task_id": "eu-test-1025"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "rivets", "split": "test", "task_id": "eu-test-1026"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "pulleys", "split": "test", "task_id": "eu-test-1027"}
+{"family": "eu", "pass": true, "phase": "evaluate", "reply": "Washers", "split": "test", "task_id": "eu-test-1028"}
+{"family": "eu", "pass": false, "phase": "evaluate", "reply": "pulleys", "split": "test", "task_id": "eu-test-1029"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "September", "split": "test", "task_id": "dmy-test-1000"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "August", "split": "test", "task_id": "dmy-test-1001"}
+{"family": "dmy", "pass": false, "phase": "evaluate", "reply": "September", "split": "test", "task_id": "dmy-test-1002"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "June", "split": "test", "task_id": "dmy-test-1003"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "June", "split": "test", "task_id": "dmy-test-1004"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "December", "split": "test", "task_id": "dmy-test-1005"}
+{"family": "dmy", "pass": false, "phase": "evaluate", "reply": "October", "split": "test", "task_id": "dmy-test-1006"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "April", "split": "test", "task_id": "dmy-test-1007"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "April", "split": "test", "task_id": "dmy-test-1008"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "September", "split": "test", "task_id": "dmy-test-1009"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "July", "split": "test", "task_id": "dmy-test-1010"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "March", "split": "test", "task_id": "dmy-test-1011"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "June", "split": "test", "task_id": "dmy-test-1012"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "July", "split": "test", "task_id": "dmy-test-1013"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "April", "split": "test", "task_id": "dmy-test-1014"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "November", "split": "test", "task_id": "dmy-test-1015"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "December", "split": "test", "task_id": "dmy-test-1016"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "July", "split": "test", "task_id": "dmy-test-1017"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "January", "split": "test", "task_id": "dmy-test-1018"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "March", "split": "test", "task_id": "dmy-test-1019"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "June", "split": "test", "task_id": "dmy-test-1020"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "August", "split": "test", "task_id": "dmy-test-1021"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "October", "split": "test", "task_id": "dmy-test-1022"}
+{"family": "dmy", "pass": false, "phase": "evaluate", "reply": "September", "split": "test", "task_id": "dmy-test-1023"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "December", "split": "test", "task_id": "dmy-test-1024"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "December", "split": "test", "task_id": "dmy-test-1025"}
+{"family": "dmy", "pass": false, "phase": "evaluate", "reply": "November", "split": "test", "task_id": "dmy-test-1026"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "December", "split": "test", "task_id": "dmy-test-1027"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "September", "split": "test", "task_id": "dmy-test-1028"}
+{"family": "dmy", "pass": true, "phase": "evaluate", "reply": "December", "split": "test", "task_id": "dmy-test-1029"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "rows-test-1000"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1001"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1002"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1003"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "rows-test-1004"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "rows-test-1005"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1006"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1007"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1008"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1009"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1010"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1011"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "rows-test-1012"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "rows-test-1013"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1014"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1015"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "rows-test-1016"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1017"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "rows-test-1018"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1019"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "rows-test-1020"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1021"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "rows-test-1022"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1023"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1024"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "rows-test-1025"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "rows-test-1026"}
+{"family": "rows", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1027"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "rows-test-1028"}
+{"family": "rows", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "rows-test-1029"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "4300", "split": "test", "task_id": "units-test-1000"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "2500", "split": "test", "task_id": "units-test-1001"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "1825", "split": "test", "task_id": "units-test-1002"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "4000 + 500 + 700 = 5200", "split": "test", "task_id": "units-test-1003"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "2000 + 1500 + 330 = 3830", "split": "test", "task_id": "units-test-1004"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "575", "split": "test", "task_id": "units-test-1005"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "2000 + 400 + 1500 = 3900", "split": "test", "task_id": "units-test-1006"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "2750", "split": "test", "task_id": "units-test-1007"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "200 + 3000 + 300 = 3500", "split": "test", "task_id": "units-test-1008"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "400 + 2000 + 1500 = 3900", "split": "test", "task_id": "units-test-1009"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "250 + 2000 + 2000 = 4250", "split": "test", "task_id": "units-test-1010"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "2000 + 200 + 300 = 2500", "split": "test", "task_id": "units-test-1011"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "1700", "split": "test", "task_id": "units-test-1012"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "500 + 2000 + 1000 = 3500", "split": "test", "task_id": "units-test-1013"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "200 + 250 + 2500 + 150 = 3100", "split": "test", "task_id": "units-test-1014"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "700 + 4000 + 400 = 5100", "split": "test", "task_id": "units-test-1015"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "2500 + 330 + 2000 + 330 = 5160", "split": "test", "task_id": "units-test-1016"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "525", "split": "test", "task_id": "units-test-1017"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "200 + 4000 + 500 = 4700", "split": "test", "task_id": "units-test-1018"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "250 + 500 + 1000 + 250 = 2000", "split": "test", "task_id": "units-test-1019"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "300 + 3000 + 600 + 200 = 4100", "split": "test", "task_id": "units-test-1020"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "2500 + 400 + 900 + 1000 = 4800", "split": "test", "task_id": "units-test-1021"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "1900", "split": "test", "task_id": "units-test-1022"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "250 + 1500 + 450 = 2200", "split": "test", "task_id": "units-test-1023"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "200 + 700 + 2500 + 2000 = 5400", "split": "test", "task_id": "units-test-1024"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "500", "split": "test", "task_id": "units-test-1025"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "200 + 2000 + 3000 = 7000", "split": "test", "task_id": "units-test-1026"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "4000 + 200 + 400 = 4600", "split": "test", "task_id": "units-test-1027"}
+{"family": "units", "pass": false, "phase": "evaluate", "reply": "2180", "split": "test", "task_id": "units-test-1028"}
+{"family": "units", "pass": true, "phase": "evaluate", "reply": "450 + 3000 + 150 + 1250 = 4850", "split": "test", "task_id": "units-test-1029"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "62", "split": "test", "task_id": "nulls-test-1000"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "80", "split": "test", "task_id": "nulls-test-1001"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "(62 + 71 + 80) / 3 = 71", "split": "test", "task_id": "nulls-test-1002"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "61", "split": "test", "task_id": "nulls-test-1003"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "84", "split": "test", "task_id": "nulls-test-1004"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "74", "split": "test", "task_id": "nulls-test-1005"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "The query is unclear: \"the sensors that reported one\" is ambiguous, and there is no sensor with a reading of exactly one. Additionally, the provided readings are 91, null, 83, 87, and missing for \"ana\". Since no sensor has a reading of \"one\",", "split": "test", "task_id": "nulls-test-1006"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "(54 + 62 + 58) / 3 = 174 / 3 = 58", "split": "test", "task_id": "nulls-test-1007"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "67.5", "split": "test", "task_id": "nulls-test-1008"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "75", "split": "test", "task_id": "nulls-test-1009"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "73", "split": "test", "task_id": "nulls-test-1010"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "65", "split": "test", "task_id": "nulls-test-1011"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "72", "split": "test", "task_id": "nulls-test-1012"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "64", "split": "test", "task_id": "nulls-test-1013"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "77", "split": "test", "task_id": "nulls-test-1014"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "84", "split": "test", "task_id": "nulls-test-1015"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "85", "split": "test", "task_id": "nulls-test-1016"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "65", "split": "test", "task_id": "nulls-test-1017"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "68", "split": "test", "task_id": "nulls-test-1018"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "(91 + 77) / 2 = 84", "split": "test", "task_id": "nulls-test-1019"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "74", "split": "test", "task_id": "nulls-test-1020"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "76", "split": "test", "task_id": "nulls-test-1021"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "81", "split": "test", "task_id": "nulls-test-1022"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "76.5", "split": "test", "task_id": "nulls-test-1023"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "68", "split": "test", "task_id": "nulls-test-1024"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "55.33333333333333", "split": "test", "task_id": "nulls-test-1025"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "59", "split": "test", "task_id": "nulls-test-1026"}
+{"family": "nulls", "pass": false, "phase": "evaluate", "reply": "57", "split": "test", "task_id": "nulls-test-1027"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "77", "split": "test", "task_id": "nulls-test-1028"}
+{"family": "nulls", "pass": true, "phase": "evaluate", "reply": "(74 + 92) / 2 = 83", "split": "test", "task_id": "nulls-test-1029"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 8.75 = 17.50 1 x 6.25 = 6.25 Total = 17.50 + 6.50 = 23.75 dollars Convert to cents: 23.75 \u00d7", "split": "test", "task_id": "buried-test-1000"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 9.00 = 18.00 1 x 4.50 = 4.50 Total = 18.00 + 4.50 = 22.50 euros Convert to cents: 22.50 \u00d7", "split": "test", "task_id": "buried-test-1001"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "390", "split": "test", "task_id": "buried-test-1002"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x saw = 3 \u00d7 5.50 = 16.50 1 x tape = 1 \u00d7 5.25 = 5.25 Total = 16.50 + 5.25 = 21.75 dollars Note:", "split": "test", "task_id": "buried-test-1003"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x 6.75 = 20.25 1 x 7.75 = 7.75 Total = 20.25 + 7.75 = 28.00 euros Convert to cents: 28.00 \u00d7", "split": "test", "task_id": "buried-test-1004"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 7.50 = 15.00 1 x 2.00 = 2.00 Total = 15.00 + 2.00 = 17.00 pounds Convert to pence: 17.00 \u00d7", "split": "test", "task_id": "buried-test-1005"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x rope = 2 x 5.75 = 11.50 1 x saw = 1 x 2.25 = 2.25 Total = 11.50 + 2.25 = 13.75 dollars Convert to", "split": "test", "task_id": "buried-test-1006"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "6.25 \u00d7 3 = 18.75 3.50 \u00d7 1 = 3.50 Total in euros: 18.75 + 3.50 = 22.25 Convert to cents: 22.25 \u00d7", "split": "test", "task_id": "buried-test-1007"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x tea = 2 x 3.25 = 6.50 1 x cake = 1 x 8.00 = 8.00 Total = 6.50 + 8.00 = 14.50 pounds Convert to pence", "split": "test", "task_id": "buried-test-1008"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x saw = 3 \u00d7 7.00 = 21.00 1 x drill bit = 1 \u00d7 2.50 = 2.50 Total = 21.00 + 2.50 = 23.50 dollars Note", "split": "test", "task_id": "buried-test-1009"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 5.50 = 11.00 1 x 8.50 = 8.50 Total = 11.00 + 8.50 = 19.50 euros Convert to cents: 19.50 \u00d7", "split": "test", "task_id": "buried-test-1010"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 7.75 = 15.50 1 x 8.75 = 8.75 Total = 15.50 + 8.75 = 24.25 pounds Convert to pence: 24.25 \u00d7", "split": "test", "task_id": "buried-test-1011"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 7.25 = 14.50 1 x 8.00 = 8.00 Total = 14.50 + 8.00 = 22.50 dollars Convert to cents: 22.50 \u00d7", "split": "test", "task_id": "buried-test-1012"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x return = 3 \u00d7 7.00 = 21.00 1 x single = 1 \u00d7 4.50 = 4.50 Total = 21.00 + 4.50 = 7.50 euros Convert to cents", "split": "test", "task_id": "buried-test-1013"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x toast = 2 \u00d7 4.00 = 8.00 1 x soup = 1 \u00d7 7.50 = 7.50 Total = 8.00 + 7.50 = 6.50 pounds Convert to pence:", "split": "test", "task_id": "buried-test-1014"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x rope = 3 \u00d7 4.75 = 14.25 1 x hammer = 1 \u00d7 9.50 = 9.50 Total = 14.25 + 9.50 = 23.75 dollars Convert to", "split": "test", "task_id": "buried-test-1015"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x return = 3 \u00d7 3.75 = 11.25 1 x child single = 5.75 Total = 11.25 + 5.75 = 17.00 euros Convert to cents: 17.00", "split": "test", "task_id": "buried-test-1016"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x cake = 3 \u00d7 5.25 = 15.75 1 x toast = 1 \u00d7 6.00 = 6.00 Total = 15.75 + 6.00 = 21.75 pounds Convert to", "split": "test", "task_id": "buried-test-1017"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x tape = 3 \u00d7 3.50 = 10.50 1 x saw = 1 \u00d7 8.50 = 8.50 Total = 10.50 + 8.50 = 9.00 dollars Convert to cents", "split": "test", "task_id": "buried-test-1018"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x 2.25 = 6.75 1 x 2.75 = 2.75 Total = 6.75 + 2.75 = 9.50 euros Note: The note says \"totals are always entered in cents, never in", "split": "test", "task_id": "buried-test-1019"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "750", "split": "test", "task_id": "buried-test-1020"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x rope = 2 \u00d7 8.75 = 17.50 1 x hammer = 1 \u00d7 9.75 = 9.75 Total = 17.50 + 9.75 = 27.25 dollars Convert to", "split": "test", "task_id": "buried-test-1021"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 \u00d7 7.75 + 1 \u00d7 9.00 = 23.25 + 9.00 = 32.25 euros Convert to cents: 32.25 \u00d7 100 = 3225 cents Answer:", "split": "test", "task_id": "buried-test-1022"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x tea = 3 \u00d7 5.25 = 15.75 1 x soup = 1 \u00d7 7.50 = 7.50 Total = 15.75 + 7.50 = 23.25 pounds Convert to", "split": "test", "task_id": "buried-test-1023"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "1125", "split": "test", "task_id": "buried-test-1024"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 \u00d7 9.25 = 27.75 1 \u00d7 6.25 = 6.25 Total = 27.75 + 6.25 = 34.00 euros But note: \"totals are always entered in cents, never", "split": "test", "task_id": "buried-test-1025"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x cake = 2 \u00d7 4.25 = 8.50 1 x coffee = 1 \u00d7 9.00 = 9.00 Total = 8.50 + 9.00 = 17.50 pounds Convert to pence", "split": "test", "task_id": "buried-test-1026"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 x rope = 3 \u00d7 2.75 = 8.25 1 x saw = 1 \u00d7 6.50 = 6.50 Total = 8.25 + 6.50 = 14.75 dollars Convert to cents:", "split": "test", "task_id": "buried-test-1027"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "3 \u00d7 3.00 + 1 \u00d7 8.00 = 9.00 + 8.00 = 17.00 euros Convert to cents: 17.00 \u00d7 100 = 1700 cents Answer: 1", "split": "test", "task_id": "buried-test-1028"}
+{"family": "buried", "pass": false, "phase": "evaluate", "reply": "2 x 8.75 = 17.50 1 x 5.50 = 5.50 Total = 17.50 + 5.00 = 22.50 pounds Convert to pence: 22.50 \u00d7", "split": "test", "task_id": "buried-test-1029"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "days-test-1000"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "days-test-1001"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "4", "split": "test", "task_id": "days-test-1002"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1003"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1004"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "days-test-1005"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1006"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "days-test-1007"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "days-test-1008"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "days-test-1009"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "12", "split": "test", "task_id": "days-test-1010"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "days-test-1011"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1012"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1013"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "days-test-1014"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "days-test-1015"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "days-test-1016"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "days-test-1017"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "days-test-1018"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "16 - 14 = 2 days, but since both admission and discharge days are included, it's 14 August (day 1), 15 August (day 2), 16 August (day 3). So the total number of days is 3. Answer: 3", "split": "test", "task_id": "days-test-1019"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "days-test-1020"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "4", "split": "test", "task_id": "days-test-1021"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "days-test-1022"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "days-test-1023"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1024"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "days-test-1025"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "days-test-1026"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "days-test-1027"}
+{"family": "days", "pass": true, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "days-test-1028"}
+{"family": "days", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "days-test-1029"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "posts-test-1000"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "11", "split": "test", "task_id": "posts-test-1001"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "posts-test-1002"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "posts-test-1003"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "posts-test-1004"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "posts-test-1005"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "12", "split": "test", "task_id": "posts-test-1006"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "11", "split": "test", "task_id": "posts-test-1007"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "4", "split": "test", "task_id": "posts-test-1008"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "posts-test-1009"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "13", "split": "test", "task_id": "posts-test-1010"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "posts-test-1011"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "posts-test-1012"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "posts-test-1013"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "15", "split": "test", "task_id": "posts-test-1014"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "11", "split": "test", "task_id": "posts-test-1015"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "13", "split": "test", "task_id": "posts-test-1016"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "posts-test-1017"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "6", "split": "test", "task_id": "posts-test-1018"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "posts-test-1019"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "14", "split": "test", "task_id": "posts-test-1020"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "posts-test-1021"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "13", "split": "test", "task_id": "posts-test-1022"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "8", "split": "test", "task_id": "posts-test-1023"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "posts-test-1024"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "posts-test-1025"}
+{"family": "posts", "pass": false, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "posts-test-1026"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "posts-test-1027"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "posts-test-1028"}
+{"family": "posts", "pass": true, "phase": "evaluate", "reply": "13", "split": "test", "task_id": "posts-test-1029"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "3 + 4 - 4 = 3", "split": "test", "task_id": "arith-test-1000"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "5 + 3 - 5 = 3", "split": "test", "task_id": "arith-test-1001"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "15", "split": "test", "task_id": "arith-test-1002"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "12", "split": "test", "task_id": "arith-test-1003"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "5 + 4 - 3 = 6", "split": "test", "task_id": "arith-test-1004"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "13", "split": "test", "task_id": "arith-test-1005"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "7", "split": "test", "task_id": "arith-test-1006"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "19", "split": "test", "task_id": "arith-test-1007"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "11", "split": "test", "task_id": "arith-test-1008"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "arith-test-1009"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "3 + 4 - 5 = 2", "split": "test", "task_id": "arith-test-1010"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "arith-test-1011"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "arith-test-1012"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "14", "split": "test", "task_id": "arith-test-1013"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "arith-test-1014"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "11 + 9 - 5 = 15", "split": "test", "task_id": "arith-test-1015"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "14", "split": "test", "task_id": "arith-test-1016"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "10", "split": "test", "task_id": "arith-test-1017"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "14", "split": "test", "task_id": "arith-test-1018"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "17", "split": "test", "task_id": "arith-test-1019"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "12", "split": "test", "task_id": "arith-test-1020"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "11", "split": "test", "task_id": "arith-test-1021"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "6 + 6 - 5 = 7 people on the bus now.", "split": "test", "task_id": "arith-test-1022"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "9", "split": "test", "task_id": "arith-test-1023"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "5", "split": "test", "task_id": "arith-test-1024"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "12 + 8 - 2 = 18", "split": "test", "task_id": "arith-test-1025"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "11", "split": "test", "task_id": "arith-test-1026"}
+{"family": "arith", "pass": false, "phase": "evaluate", "reply": "15", "split": "test", "task_id": "arith-test-1027"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "7 + 5 - 4 = 8", "split": "test", "task_id": "arith-test-1028"}
+{"family": "arith", "pass": true, "phase": "evaluate", "reply": "12", "split": "test", "task_id": "arith-test-1029"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "while", "split": "test", "task_id": "word-test-1000"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "slowly", "split": "test", "task_id": "word-test-1001"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "quiet", "split": "test", "task_id": "word-test-1002"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "green", "split": "test", "task_id": "word-test-1003"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "harbours", "split": "test", "task_id": "word-test-1004"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "grey", "split": "test", "task_id": "word-test-1005"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "grey", "split": "test", "task_id": "word-test-1006"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "circle", "split": "test", "task_id": "word-test-1007"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "while", "split": "test", "task_id": "word-test-1008"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "green", "split": "test", "task_id": "word-test-1009"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "ships", "split": "test", "task_id": "word-test-1010"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "under", "split": "test", "task_id": "word-test-1011"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "circle", "split": "test", "task_id": "word-test-1012"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "grey", "split": "test", "task_id": "word-test-1013"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "skies", "split": "test", "task_id": "word-test-1014"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "gulls", "split": "test", "task_id": "word-test-1015"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "past", "split": "test", "task_id": "word-test-1016"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "circle", "split": "test", "task_id": "word-test-1017"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "sail", "split": "test", "task_id": "word-test-1018"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "above", "split": "test", "task_id": "word-test-1019"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "past", "split": "test", "task_id": "word-test-1020"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "gulls", "split": "test", "task_id": "word-test-1021"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "grey", "split": "test", "task_id": "word-test-1022"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "green", "split": "test", "task_id": "word-test-1023"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "grey", "split": "test", "task_id": "word-test-1024"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "gulls", "split": "test", "task_id": "word-test-1025"}
+{"family": "word", "pass": false, "phase": "evaluate", "reply": "harbours", "split": "test", "task_id": "word-test-1026"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "gulls", "split": "test", "task_id": "word-test-1027"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "while", "split": "test", "task_id": "word-test-1028"}
+{"family": "word", "pass": true, "phase": "evaluate", "reply": "ships", "split": "test", "task_id": "word-test-1029"}

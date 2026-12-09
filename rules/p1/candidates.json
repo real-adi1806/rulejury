@@ -1,0 +1,135 @@
+[
+ {
+  "id": "buried-1",
+  "text": "Convert all prices to pence, then multiply by quantity and sum them up.",
+  "family": "buried",
+  "from_task": "buried-train-10",
+  "wrong_reply": "477"
+ },
+ {
+  "id": "buried-2",
+  "text": "Convert all prices to cents and sum them accordingly, then present the total in cents only.",
+  "family": "buried",
+  "from_task": "buried-train-11",
+  "wrong_reply": "7.00 \u00d7 3 = 21.00 6.50 \u00d7 1 = 6.50 Total = 21.00 + 6.50 = 27.50 dollars In cents: 27.50 \u00d7 1"
+ },
+ {
+  "id": "buried-3",
+  "text": "Convert all prices to pence and multiply by quantity, then sum all items before finalizing the total.",
+  "family": "buried",
+  "from_task": "buried-train-12",
+  "wrong_reply": "575"
+ },
+ {
+  "id": "dmy-1",
+  "text": "Check the date format and interpret the month correctly, not just the numerical value.",
+  "family": "dmy",
+  "from_task": "dmy-train-12",
+  "wrong_reply": "January"
+ },
+ {
+  "id": "dmy-2",
+  "text": "Always identify the month associated with the date provided in the entry, not the date of the action.",
+  "family": "dmy",
+  "from_task": "dmy-train-14",
+  "wrong_reply": "January"
+ },
+ {
+  "id": "eu-1",
+  "text": "Compare all values numerically and select the item with the highest cost, regardless of format or presentation.",
+  "family": "eu",
+  "from_task": "eu-train-13",
+  "wrong_reply": "valves"
+ },
+ {
+  "id": "eu-2",
+  "text": "Compare all values numerically and select the item with the greatest numerical price.",
+  "family": "eu",
+  "from_task": "eu-train-14",
+  "wrong_reply": "valves"
+ },
+ {
+  "id": "nulls-1",
+  "text": "Average score should only include students with non-null scores; exclude those with missing values.",
+  "family": "nulls",
+  "from_task": "nulls-train-10",
+  "wrong_reply": "69.33333333333334"
+ },
+ {
+  "id": "nulls-2",
+  "text": "Calculate the mean only from sensors with valid non-null readings, ignoring those with missing or null values.",
+  "family": "nulls",
+  "from_task": "nulls-train-11",
+  "wrong_reply": "0"
+ },
+ {
+  "id": "nulls-3",
+  "text": "Average score should exclude null values and only include students with valid, non-null scores.",
+  "family": "nulls",
+  "from_task": "nulls-train-12",
+  "wrong_reply": "68.5"
+ },
+ {
+  "id": "posts-1",
+  "text": "Include both the starting and ending points when counting items placed at intervals along a path.",
+  "family": "posts",
+  "from_task": "posts-train-11",
+  "wrong_reply": "14"
+ },
+ {
+  "id": "posts-2",
+  "text": "Include the starting point in the count when markers are placed at intervals along a path.",
+  "family": "posts",
+  "from_task": "posts-train-13",
+  "wrong_reply": "4"
+ },
+ {
+  "id": "posts-3",
+  "text": "Include the starting point in the count when items are placed at equal intervals along a path.",
+  "family": "posts",
+  "from_task": "posts-train-15",
+  "wrong_reply": "9"
+ },
+ {
+  "id": "rows-1",
+  "text": "Count only the rows with individual entries, not the total row at the end.",
+  "family": "rows",
+  "from_task": "rows-train-10",
+  "wrong_reply": "10"
+ },
+ {
+  "id": "rows-2",
+  "text": "Ignore rows where the name is \"TOTAL\" when counting person records.",
+  "family": "rows",
+  "from_task": "rows-train-13",
+  "wrong_reply": "6"
+ },
+ {
+  "id": "rows-3",
+  "text": "Count only the rows with individual entries, not the total row at the end of the dataset.",
+  "family": "rows",
+  "from_task": "rows-train-14",
+  "wrong_reply": "8"
+ },
+ {
+  "id": "units-1",
+  "text": "Convert all weights to the same unit before adding them together.",
+  "family": "units",
+  "from_task": "units-train-10",
+  "wrong_reply": "1250"
+ },
+ {
+  "id": "units-2",
+  "text": "Convert all distances to the same unit before adding them together.",
+  "family": "units",
+  "from_task": "units-train-13",
+  "wrong_reply": "2150"
+ },
+ {
+  "id": "units-3",
+  "text": "Convert all weights to the same unit before adding them together.",
+  "family": "units",
+  "from_task": "units-train-14",
+  "wrong_reply": "1500"
+ }
+]

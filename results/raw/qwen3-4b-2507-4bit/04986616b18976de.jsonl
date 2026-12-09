@@ -1,0 +1,54 @@
+{"family": "buried", "pass": false, "phase": "jury", "reply": "1700", "split": "select", "task_id": "buried-select-100"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 \u00d7 2.00 = 4.00 (drill bits) 1 \u00d7 4.75 = 4.75 (tape) Total in dollars: 4.00 + 4.75 = 8.75 Convert to cents: 8", "split": "select", "task_id": "buried-select-101"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "495", "split": "select", "task_id": "buried-select-102"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "400", "split": "select", "task_id": "buried-select-103"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "850", "split": "select", "task_id": "buried-select-104"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x glue = 3 \u00d7 5.00 = 15.00 1 x saw = 5.50 Total in dollars = 15.00 + 5.50 = 20.50 Convert to cents: 20.50", "split": "select", "task_id": "buried-select-105"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x soup = 3 \u00d7 7.25 = 21.75 1 x coffee = 1 \u00d7 3.00 = 3.00 Total in pounds = 21.75 + 3.00 = 24.75 Convert", "split": "select", "task_id": "buried-select-106"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x rope = 3 \u00d7 3.50 = 10.50 1 x saw = 6.50 Total = 10.50 + 6.50 = 17.00 dollars Convert to cents: 17.00 \u00d7", "split": "select", "task_id": "buried-select-107"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x cake = 3 \u00d7 9.25 = 27.75 1 x tea = 9.00 Total in pounds: 27.75 + 9.00 = 36.75 Convert to pence: 36.7", "split": "select", "task_id": "buried-select-108"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x glue = 3 x 5.00 = 15.00 1 x drill bit = 6.50 Total in dollars = 15.00 + 6.50 = 21.50 Convert to cents: 21.5", "split": "select", "task_id": "buried-select-109"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-200"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-201"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-202"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "4", "split": "control", "task_id": "arith-control-203"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11 + 3 - 3 = 11", "split": "control", "task_id": "arith-control-204"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "3", "split": "control", "task_id": "arith-control-205"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-206"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "7", "split": "control", "task_id": "arith-control-207"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "16", "split": "control", "task_id": "arith-control-208"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "12", "split": "control", "task_id": "arith-control-209"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "harbours", "split": "control", "task_id": "word-control-200"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "slowly", "split": "control", "task_id": "word-control-201"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-202"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "above", "split": "control", "task_id": "word-control-203"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "old", "split": "control", "task_id": "word-control-204"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-205"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-206"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-207"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-208"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "quiet", "split": "control", "task_id": "word-control-209"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "springs", "split": "control", "task_id": "eu-control-300"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "gaskets", "split": "control", "task_id": "eu-control-301"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "August", "split": "control", "task_id": "dmy-control-300"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "control", "task_id": "dmy-control-301"}
+{"family": "rows", "pass": true, "phase": "jury", "reply": "6", "split": "control", "task_id": "rows-control-300"}
+{"family": "rows", "pass": true, "phase": "jury", "reply": "5", "split": "control", "task_id": "rows-control-301"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "1500 + 200 + 300 = 2000", "split": "control", "task_id": "units-control-300"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "2 km = 2000 m 4 km = 4000 m 300 m = 300 m Total = 2000 + 4000 + 300 = 6300", "split": "control", "task_id": "units-control-301"}
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "(66 + 52 + 59) / 3 = 59", "split": "control", "task_id": "nulls-control-300"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "67", "split": "control", "task_id": "nulls-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-300"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-301"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "14", "split": "control", "task_id": "posts-control-300"}
+{"family": "posts", "pass": true, "phase": "jury", "reply": "112 \u00f7 16 = 7 The flags are placed at 0, 16, 32, 48, 64, 80, 96, and 112 m. That's 8 flags. Answer: 8", "split": "control", "task_id": "posts-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "7", "split": "select", "task_id": "days-select-100"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "8", "split": "select", "task_id": "days-select-101"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "6", "split": "select", "task_id": "days-select-102"}
+{"family": "days", "pass": false, "phase": "jury", "reply": "5", "split": "select", "task_id": "days-select-103"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "8", "split": "select", "task_id": "days-select-104"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "8", "split": "select", "task_id": "days-select-105"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "6", "split": "select", "task_id": "days-select-106"}
+{"family": "days", "pass": false, "phase": "jury", "reply": "4", "split": "select", "task_id": "days-select-107"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "3", "split": "select", "task_id": "days-select-108"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "6", "split": "select", "task_id": "days-select-109"}

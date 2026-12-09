@@ -1,0 +1,54 @@
+{"family": "eu", "pass": true, "phase": "jury", "reply": "springs", "split": "select", "task_id": "eu-select-100"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "anchors", "split": "select", "task_id": "eu-select-101"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-102"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-103"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "washers", "split": "select", "task_id": "eu-select-104"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "pulleys", "split": "select", "task_id": "eu-select-105"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-106"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-107"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-108"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "gaskets", "split": "select", "task_id": "eu-select-109"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-200"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-201"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-202"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "4 books were originally on the shelf. 3 are added: 4 + 3 = 7 3 are taken away: 7 - 3 = 4 Final answer: 4", "split": "control", "task_id": "arith-control-203"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11 + 3 - 3 = 11", "split": "control", "task_id": "arith-control-204"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "3 + 3 - 2 = 4", "split": "control", "task_id": "arith-control-205"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-206"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "7", "split": "control", "task_id": "arith-control-207"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "16", "split": "control", "task_id": "arith-control-208"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "12", "split": "control", "task_id": "arith-control-209"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "harbours", "split": "control", "task_id": "word-control-200"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "slowly", "split": "control", "task_id": "word-control-201"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-202"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "above", "split": "control", "task_id": "word-control-203"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "old", "split": "control", "task_id": "word-control-204"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-205"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-206"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-207"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-208"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "quiet", "split": "control", "task_id": "word-control-209"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "August", "split": "control", "task_id": "dmy-control-300"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "control", "task_id": "dmy-control-301"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "8", "split": "control", "task_id": "rows-control-300"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "6", "split": "control", "task_id": "rows-control-301"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "1500 + 200 + 300 = 2000", "split": "control", "task_id": "units-control-300"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "2 km = 2000 m 4 km = 4000 m 300 m = 300 m Total = 2000 + 4000 + 300 = 6300", "split": "control", "task_id": "units-control-301"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "55.5", "split": "control", "task_id": "nulls-control-300"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query asks for the mean reading of sensors that reported a value. However, in the provided records, only \"fay\", \"ana\", and \"ivo\" are listed with readings. \"Ivo\" has no reading (null), so only \"fay\" (65) and \"ana\" (4", "split": "control", "task_id": "nulls-control-301"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "950", "split": "control", "task_id": "buried-control-300"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "975", "split": "control", "task_id": "buried-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-300"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-301"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "14", "split": "control", "task_id": "posts-control-300"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "7", "split": "control", "task_id": "posts-control-301"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "December", "split": "select", "task_id": "dmy-select-100"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "February", "split": "select", "task_id": "dmy-select-101"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "May", "split": "select", "task_id": "dmy-select-102"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "select", "task_id": "dmy-select-103"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "September", "split": "select", "task_id": "dmy-select-104"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "July", "split": "select", "task_id": "dmy-select-105"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "select", "task_id": "dmy-select-106"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "March", "split": "select", "task_id": "dmy-select-107"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "select", "task_id": "dmy-select-108"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "February", "split": "select", "task_id": "dmy-select-109"}

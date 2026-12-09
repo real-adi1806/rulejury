@@ -1,0 +1,409 @@
+{
+ "note": "added after the main results; rules replayed on another family's SELECT tasks",
+ "n_rules": 57,
+ "passed_gain_gate": 0,
+ "gain_min": -3,
+ "gain_max": 1,
+ "rows": [
+  {
+   "run": "p0",
+   "rule": "buried-1",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "buried-2",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "buried-3",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "days-1",
+   "replayed_on": "posts",
+   "gain": 1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "dmy-1",
+   "replayed_on": "rows",
+   "gain": 1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "dmy-2",
+   "replayed_on": "rows",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "eu-1",
+   "replayed_on": "dmy",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "eu-2",
+   "replayed_on": "dmy",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "nulls-1",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "nulls-2",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "nulls-3",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "posts-1",
+   "replayed_on": "eu",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "posts-2",
+   "replayed_on": "eu",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "posts-3",
+   "replayed_on": "eu",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "rows-1",
+   "replayed_on": "units",
+   "gain": -2,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "rows-2",
+   "replayed_on": "units",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "rows-3",
+   "replayed_on": "units",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "units-1",
+   "replayed_on": "nulls",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p0",
+   "rule": "units-2",
+   "replayed_on": "nulls",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "buried-1",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "buried-2",
+   "replayed_on": "days",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "buried-3",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "dmy-1",
+   "replayed_on": "rows",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "dmy-2",
+   "replayed_on": "rows",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "eu-1",
+   "replayed_on": "dmy",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "eu-2",
+   "replayed_on": "dmy",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "nulls-1",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "nulls-2",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "nulls-3",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "posts-1",
+   "replayed_on": "eu",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "posts-2",
+   "replayed_on": "eu",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "posts-3",
+   "replayed_on": "eu",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "rows-1",
+   "replayed_on": "units",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "rows-2",
+   "replayed_on": "units",
+   "gain": 1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "rows-3",
+   "replayed_on": "units",
+   "gain": -3,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "units-1",
+   "replayed_on": "nulls",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "units-2",
+   "replayed_on": "nulls",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p1",
+   "rule": "units-3",
+   "replayed_on": "nulls",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "buried-1",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "buried-2",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "buried-3",
+   "replayed_on": "days",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "days-1",
+   "replayed_on": "posts",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "days-2",
+   "replayed_on": "posts",
+   "gain": 1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "days-3",
+   "replayed_on": "posts",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "eu-1",
+   "replayed_on": "dmy",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "nulls-1",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "nulls-2",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "nulls-3",
+   "replayed_on": "buried",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "posts-1",
+   "replayed_on": "eu",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "posts-2",
+   "replayed_on": "eu",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "posts-3",
+   "replayed_on": "eu",
+   "gain": -2,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "rows-1",
+   "replayed_on": "units",
+   "gain": -2,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "rows-2",
+   "replayed_on": "units",
+   "gain": -2,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "rows-3",
+   "replayed_on": "units",
+   "gain": -3,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "units-1",
+   "replayed_on": "nulls",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "units-2",
+   "replayed_on": "nulls",
+   "gain": 0,
+   "would_pass_gain_gate": false
+  },
+  {
+   "run": "p2",
+   "rule": "units-3",
+   "replayed_on": "nulls",
+   "gain": -1,
+   "would_pass_gain_gate": false
+  }
+ ],
+ "model_calls": 500
+}

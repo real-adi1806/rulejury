@@ -1,0 +1,86 @@
+{
+ "model": "qwen3-4b-2507-4bit",
+ "model_path": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+ "model_revision": "50d4277",
+ "pipelines": [
+  0,
+  1,
+  2
+ ],
+ "memory_sizes": {
+  "0": {
+   "none": {
+    "rules": 0,
+    "chars": 0,
+    "tokens": 0
+   },
+   "naive": {
+    "rules": 19,
+    "chars": 1857,
+    "tokens": 375
+   },
+   "tested": {
+    "rules": 1,
+    "chars": 176,
+    "tokens": 40
+   }
+  },
+  "1": {
+   "none": {
+    "rules": 0,
+    "chars": 0,
+    "tokens": 0
+   },
+   "naive": {
+    "rules": 19,
+    "chars": 1786,
+    "tokens": 352
+   },
+   "tested": {
+    "rules": 2,
+    "chars": 229,
+    "tokens": 47
+   }
+  },
+  "2": {
+   "none": {
+    "rules": 0,
+    "chars": 0,
+    "tokens": 0
+   },
+   "naive": {
+    "rules": 19,
+    "chars": 1877,
+    "tokens": 383
+   },
+   "tested": {
+    "rules": 1,
+    "chars": 200,
+    "tokens": 46
+   }
+  }
+ },
+ "model_calls_this_invocation": 2700,
+ "wall_seconds_this_invocation": 261.9,
+ "log": {
+  "splits_written_utc": "2026-12-08T07:16:58+00:00",
+  "phases": [
+   {
+    "phase": "learn",
+    "start_utc": "2026-12-08T07:22:16+00:00"
+   },
+   {
+    "phase": "jury",
+    "start_utc": "2026-12-08T07:22:16+00:00"
+   },
+   {
+    "phase": "evaluate",
+    "start_utc": "2026-12-08T07:22:16+00:00"
+   },
+   {
+    "phase": "done",
+    "start_utc": "2026-12-08T07:26:37+00:00"
+   }
+  ]
+ }
+}

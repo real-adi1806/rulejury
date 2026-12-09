@@ -1,0 +1,54 @@
+{"family": "units", "pass": true, "phase": "jury", "reply": "450 g + 0.5 kg + 3 kg = 450 g + 500 g + 3000 g = 3950 g", "split": "select", "task_id": "units-select-100"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "500 + 3000 + 400 = 3900", "split": "select", "task_id": "units-select-101"}
+{"family": "units", "pass": false, "phase": "jury", "reply": "400 + 450 + 1500 + 2500 = 4800", "split": "select", "task_id": "units-select-102"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "2 km = 2000 m 1 km = 1000 m 400 m = 400 m Total = 2000 + 1000 + 400 = 3400", "split": "select", "task_id": "units-select-103"}
+{"family": "units", "pass": false, "phase": "jury", "reply": "1150", "split": "select", "task_id": "units-select-104"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "300 + 2000 + 300 + 4000 = 6600", "split": "select", "task_id": "units-select-105"}
+{"family": "units", "pass": false, "phase": "jury", "reply": "1050", "split": "select", "task_id": "units-select-106"}
+{"family": "units", "pass": false, "phase": "jury", "reply": "300 + 500 + 2500 + 1000 = 3300", "split": "select", "task_id": "units-select-107"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "450 + 200 + 1500 = 2150", "split": "select", "task_id": "units-select-108"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "700 + 2000 + 200 = 2900", "split": "select", "task_id": "units-select-109"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-200"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-201"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-202"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "4", "split": "control", "task_id": "arith-control-203"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11 + 3 - 3 = 11", "split": "control", "task_id": "arith-control-204"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "3 + 3 - 2 = 4", "split": "control", "task_id": "arith-control-205"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-206"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "3 + 5 - 1 = 7", "split": "control", "task_id": "arith-control-207"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "16", "split": "control", "task_id": "arith-control-208"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "10", "split": "control", "task_id": "arith-control-209"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "harbours", "split": "control", "task_id": "word-control-200"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "skies", "split": "control", "task_id": "word-control-201"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-202"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "above", "split": "control", "task_id": "word-control-203"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "old", "split": "control", "task_id": "word-control-204"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-205"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-206"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-207"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-208"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "quiet", "split": "control", "task_id": "word-control-209"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "springs", "split": "control", "task_id": "eu-control-300"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "springs", "split": "control", "task_id": "eu-control-301"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "August", "split": "control", "task_id": "dmy-control-300"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "control", "task_id": "dmy-control-301"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "7", "split": "control", "task_id": "rows-control-300"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "6", "split": "control", "task_id": "rows-control-301"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "55.5", "split": "control", "task_id": "nulls-control-300"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query asks for the mean reading of sensors that reported a value. However, in the provided data, only \"fay\" and \"ana\" have readings (65 and 49), and the others have null values. The term \"reported one\" is ambiguous and does not match any clear data point.", "split": "control", "task_id": "nulls-control-301"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x juice = 3 \u00d7 9.50 = 28.50 1 x coffee = 1 \u00d7 5.75 = 5.75 Total = 28.50 + 5.75 = 34.25 pounds Convert to", "split": "control", "task_id": "buried-control-300"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tape = 2 x 9.75 = 19.50 1 x glue = 5.75 Total = 19.50 + 5.75 = 25.25 Since totals are in cents: 25.25", "split": "control", "task_id": "buried-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-300"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-301"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "14", "split": "control", "task_id": "posts-control-300"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "112 \u00f7 16 = 7 But flags are placed at both ends, so we include both start and end. The positions are at 0, 16, 32, 48, 64, 80, 96, 112 ,", "split": "control", "task_id": "posts-control-301"}
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "88", "split": "select", "task_id": "nulls-select-100"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query is unclear. No sensor reported a value of \"one\" (1), and the term \"one\" is not defined in the context of the readings. Additionally, there is no data indicating a sensor reported a value of 1. The readings provided are: 67, 75, null,", "split": "select", "task_id": "nulls-select-101"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "92.33333333333334", "split": "select", "task_id": "nulls-select-102"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query mentions \"the sensors that reported one,\" but none of the provided readings are equal to 1. Additionally, there are null values for \"cleo\" and \"ivo,\" and the only readings are 60 and 66. Since no sensor reported a reading of 1, there are no valid", "split": "select", "task_id": "nulls-select-103"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "56", "split": "select", "task_id": "nulls-select-104"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query asks for the mean reading of sensors that reported a value of \"one\". However, in the provided data, no sensor has a reading of 1. All readings are 64, 80, 72, or null. There is no sensor with a reading of one. Therefore, there", "split": "select", "task_id": "nulls-select-105"}
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "90", "split": "select", "task_id": "nulls-select-106"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "85", "split": "select", "task_id": "nulls-select-107"}
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "74", "split": "select", "task_id": "nulls-select-108"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "82", "split": "select", "task_id": "nulls-select-109"}

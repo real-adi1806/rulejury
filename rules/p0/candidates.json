@@ -1,0 +1,135 @@
+[
+ {
+  "id": "buried-1",
+  "text": "Convert all prices to pence, multiply by quantity, and sum before returning the total in pence.",
+  "family": "buried",
+  "from_task": "buried-train-0",
+  "wrong_reply": "1650"
+ },
+ {
+  "id": "buried-2",
+  "text": "Convert all prices to cents and sum them in cents, never in dollars.",
+  "family": "buried",
+  "from_task": "buried-train-1",
+  "wrong_reply": "3 x rope = 3 x 6.25 = 18.75 1 x drill bit = 5.25 Total = 18.75 + 5.25 = 24.00 Since totals are in cents: 24.0"
+ },
+ {
+  "id": "buried-3",
+  "text": "Convert all prices to pence, then multiply by quantity and sum them up before returning the total in pence.",
+  "family": "buried",
+  "from_task": "buried-train-2",
+  "wrong_reply": "675"
+ },
+ {
+  "id": "days-1",
+  "text": "Count the number of days inclusive only if the start and end days are both included, excluding the extra day when the start and end are the same.",
+  "family": "days",
+  "from_task": "days-train-4",
+  "wrong_reply": "6"
+ },
+ {
+  "id": "dmy-1",
+  "text": "Always verify the month associated with the date in the maintenance log before responding.",
+  "family": "dmy",
+  "from_task": "dmy-train-2",
+  "wrong_reply": "May"
+ },
+ {
+  "id": "dmy-2",
+  "text": "Identify the month associated with the date provided in the visit record, not the month the action was scheduled or described.",
+  "family": "dmy",
+  "from_task": "dmy-train-3",
+  "wrong_reply": "April"
+ },
+ {
+  "id": "eu-1",
+  "text": "Compare all prices numerically and select the product with the smallest value.",
+  "family": "eu",
+  "from_task": "eu-train-0",
+  "wrong_reply": "castors"
+ },
+ {
+  "id": "eu-2",
+  "text": "Compare all values numerically and select the item with the highest cost.",
+  "family": "eu",
+  "from_task": "eu-train-1",
+  "wrong_reply": "valves"
+ },
+ {
+  "id": "nulls-1",
+  "text": "Ignore null scores when calculating the average; only include students with valid, non-null scores.",
+  "family": "nulls",
+  "from_task": "nulls-train-0",
+  "wrong_reply": "62"
+ },
+ {
+  "id": "nulls-2",
+  "text": "Calculate the mean only from sensors with valid non-null readings, excluding those with missing or null values.",
+  "family": "nulls",
+  "from_task": "nulls-train-1",
+  "wrong_reply": "76"
+ },
+ {
+  "id": "nulls-3",
+  "text": "Calculate the mean only from sensors with valid, non-null readings.",
+  "family": "nulls",
+  "from_task": "nulls-train-3",
+  "wrong_reply": "45"
+ },
+ {
+  "id": "posts-1",
+  "text": "Add one post for the starting point and divide the length by the spacing, then add 1 for the endpoint.",
+  "family": "posts",
+  "from_task": "posts-train-0",
+  "wrong_reply": "13"
+ },
+ {
+  "id": "posts-2",
+  "text": "Include the starting point in the count when markers are placed at equal intervals along a path.",
+  "family": "posts",
+  "from_task": "posts-train-1",
+  "wrong_reply": "4"
+ },
+ {
+  "id": "posts-3",
+  "text": "Include the starting point in the count when items are placed at equal intervals along a path.",
+  "family": "posts",
+  "from_task": "posts-train-3",
+  "wrong_reply": "5"
+ },
+ {
+  "id": "rows-1",
+  "text": "Exclude rows where the name is \"TOTAL\" when counting individuals.",
+  "family": "rows",
+  "from_task": "rows-train-0",
+  "wrong_reply": "8"
+ },
+ {
+  "id": "rows-2",
+  "text": "Ignore rows with a total row in the summary; count only distinct person entries, not aggregated or summary lines.",
+  "family": "rows",
+  "from_task": "rows-train-1",
+  "wrong_reply": "6"
+ },
+ {
+  "id": "rows-3",
+  "text": "Count only the rows with individual entries, not the total row at the end.",
+  "family": "rows",
+  "from_task": "rows-train-2",
+  "wrong_reply": "6"
+ },
+ {
+  "id": "units-1",
+  "text": "Convert all weights to the same unit and sum them accurately.",
+  "family": "units",
+  "from_task": "units-train-0",
+  "wrong_reply": "1050"
+ },
+ {
+  "id": "units-2",
+  "text": "Convert all weights to the same unit before adding them together.",
+  "family": "units",
+  "from_task": "units-train-4",
+  "wrong_reply": "600 + 750 + 2500 + 1500 = 5300"
+ }
+]

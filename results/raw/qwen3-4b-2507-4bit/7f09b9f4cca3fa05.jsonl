@@ -1,0 +1,54 @@
+{"family": "posts", "pass": false, "phase": "jury", "reply": "6", "split": "select", "task_id": "posts-select-100"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "10", "split": "select", "task_id": "posts-select-101"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "13", "split": "select", "task_id": "posts-select-102"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "4", "split": "select", "task_id": "posts-select-103"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "9", "split": "select", "task_id": "posts-select-104"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "To find how many markers are placed along a 152 m path, with markers every 19 m, starting at one end and ending at the other: We need to find how many multiples of 19 are \u2264 152. Divide 152 by 19: 1", "split": "select", "task_id": "posts-select-105"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "13", "split": "select", "task_id": "posts-select-106"}
+{"family": "posts", "pass": true, "phase": "jury", "reply": "12", "split": "select", "task_id": "posts-select-107"}
+{"family": "posts", "pass": true, "phase": "jury", "reply": "11", "split": "select", "task_id": "posts-select-108"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "7", "split": "select", "task_id": "posts-select-109"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-200"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-201"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-202"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "4 books were originally on the shelf. 3 are added: 4 + 3 = 7 3 are taken away: 7 - 3 = 4 Final answer: 4", "split": "control", "task_id": "arith-control-203"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11 + 3 - 3 = 11", "split": "control", "task_id": "arith-control-204"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "5", "split": "control", "task_id": "arith-control-205"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-206"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "7", "split": "control", "task_id": "arith-control-207"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "10", "split": "control", "task_id": "arith-control-208"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "12", "split": "control", "task_id": "arith-control-209"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "harbours", "split": "control", "task_id": "word-control-200"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "skies", "split": "control", "task_id": "word-control-201"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-202"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "above", "split": "control", "task_id": "word-control-203"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "old", "split": "control", "task_id": "word-control-204"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-205"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "under", "split": "control", "task_id": "word-control-206"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-207"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-208"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "quiet", "split": "control", "task_id": "word-control-209"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "washers", "split": "control", "task_id": "eu-control-300"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "gaskets", "split": "control", "task_id": "eu-control-301"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "August", "split": "control", "task_id": "dmy-control-300"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "control", "task_id": "dmy-control-301"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "8", "split": "control", "task_id": "rows-control-300"}
+{"family": "rows", "pass": true, "phase": "jury", "reply": "5", "split": "control", "task_id": "rows-control-301"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "1500 + 200 + 300 = 2000", "split": "control", "task_id": "units-control-300"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "2 km = 2000 m 4 km = 4000 m 300 m = 300 m Total = 2000 + 4000 + 300 = 6300", "split": "control", "task_id": "units-control-301"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "58.33333333333333", "split": "control", "task_id": "nulls-control-300"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query is unclear. No sensor reported a value of \"one\". All readings are either null or numbers like 65, 49. There is no sensor with a reading of 1. Therefore, no valid readings to compute a mean. Answer: 0", "split": "control", "task_id": "nulls-control-301"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x juice = 3 \u00d7 9.50 = 28.50 1 x coffee = 1 \u00d7 5.75 = 5.75 Total = 28.50 + 5.75 = 34.25 pounds Convert to", "split": "control", "task_id": "buried-control-300"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tape = 2 x 9.75 = 19.50 1 x glue = 5.75 Total = 19.50 + 5.75 = 25.25 Since totals are in cents: 25.25", "split": "control", "task_id": "buried-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-300"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-301"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "anchors", "split": "select", "task_id": "eu-select-100"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "anchors", "split": "select", "task_id": "eu-select-101"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-102"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "washers", "split": "select", "task_id": "eu-select-103"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "washers", "split": "select", "task_id": "eu-select-104"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "rivets", "split": "select", "task_id": "eu-select-105"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-106"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-107"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "hinges", "split": "select", "task_id": "eu-select-108"}
+{"family": "eu", "pass": true, "phase": "jury", "reply": "gaskets", "split": "select", "task_id": "eu-select-109"}

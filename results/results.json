@@ -1,0 +1,2929 @@
+{
+ "generated_utc": "2026-12-08T07:33:51+00:00",
+ "model": {
+  "name": "qwen3-4b-2507-4bit",
+  "hf_path": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "revision": "50d4277",
+  "base_model": "Qwen/Qwen3-4B-Instruct-2507",
+  "licence": "Apache-2.0",
+  "licence_source": "model card of mlx-community/Qwen3-4B-Instruct-2507-4bit (license: apache-2.0, license_link to the base model) and the LICENSE file of Qwen/Qwen3-4B-Instruct-2507 (Apache License 2.0), both read on 8 Dec 2026"
+ },
+ "splits": {
+  "written_utc": "2026-12-08T07:16:58+00:00",
+  "splits_json_sha256": "f24312818dafc3f0afcd86f5b10be230549fc5f2a64702a940834d7b8b516c28",
+  "sizes": {
+   "train_p0": 48,
+   "train_p1": 48,
+   "train_p2": 48,
+   "select": 80,
+   "control": 36,
+   "test": 300
+  },
+  "test_seeds_per_family": 30,
+  "keep_rule": {
+   "min_select_gain": 2,
+   "max_control_loss": 1,
+   "max_rules_per_family": 3
+  }
+ },
+ "compute": {
+  "jury_phase_calls": 2517,
+  "jury_phase_seconds": 287.2,
+  "evaluate_phase_calls": 2700,
+  "evaluate_phase_seconds": 261.9,
+  "phase_log": [
+   {
+    "splits_written_utc": "2026-12-08T07:16:58+00:00",
+    "phases": [
+     {
+      "phase": "learn",
+      "start_utc": "2026-12-08T07:17:16+00:00"
+     },
+     {
+      "phase": "jury",
+      "start_utc": "2026-12-08T07:17:44+00:00"
+     },
+     {
+      "phase": "done",
+      "start_utc": "2026-12-08T07:22:04+00:00"
+     }
+    ]
+   },
+   {
+    "splits_written_utc": "2026-12-08T07:16:58+00:00",
+    "phases": [
+     {
+      "phase": "learn",
+      "start_utc": "2026-12-08T07:22:16+00:00"
+     },
+     {
+      "phase": "jury",
+      "start_utc": "2026-12-08T07:22:16+00:00"
+     },
+     {
+      "phase": "evaluate",
+      "start_utc": "2026-12-08T07:22:16+00:00"
+     },
+     {
+      "phase": "done",
+      "start_utc": "2026-12-08T07:26:37+00:00"
+     }
+    ]
+   }
+  ]
+ },
+ "pipelines": {
+  "0": {
+   "candidates": 19,
+   "kept": 1,
+   "kept_ids": [
+    "posts-1"
+   ],
+   "verdicts": [
+    {
+     "id": "buried-1",
+     "text": "Convert all prices to pence, multiply by quantity, and sum before returning the total in pence.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "buried-2",
+     "text": "Convert all prices to cents and sum them in cents, never in dollars.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 1,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 1,
+     "select_n": 10,
+     "control_loss": -3,
+     "control_base": 20,
+     "control_with_rule": 23,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "buried-3",
+     "text": "Convert all prices to pence, then multiply by quantity and sum them up before returning the total in pence.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "days-1",
+     "text": "Count the number of days inclusive only if the start and end days are both included, excluding the extra day when the start and end are the same.",
+     "family": "days",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 2,
+     "select_broke": 1,
+     "select_base": 8,
+     "select_with_rule": 9,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 18,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "dmy-1",
+     "text": "Always verify the month associated with the date in the maintenance log before responding.",
+     "family": "dmy",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 7,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 19,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "dmy-2",
+     "text": "Identify the month associated with the date provided in the visit record, not the month the action was scheduled or described.",
+     "family": "dmy",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 7,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 19,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "eu-1",
+     "text": "Compare all prices numerically and select the product with the smallest value.",
+     "family": "eu",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 6,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 19,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "eu-2",
+     "text": "Compare all values numerically and select the item with the highest cost.",
+     "family": "eu",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 6,
+     "select_with_rule": 5,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 19,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-1",
+     "text": "Ignore null scores when calculating the average; only include students with valid, non-null scores.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 1,
+     "select_broke": 1,
+     "select_base": 4,
+     "select_with_rule": 4,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 20,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-2",
+     "text": "Calculate the mean only from sensors with valid non-null readings, excluding those with missing or null values.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 20,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-3",
+     "text": "Calculate the mean only from sensors with valid, non-null readings.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-1",
+     "text": "Add one post for the starting point and divide the length by the spacing, then add 1 for the endpoint.",
+     "family": "posts",
+     "keep": true,
+     "select_gain": 4,
+     "select_fixed": 4,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "kept: +4 on its own tasks, control unchanged or better"
+    },
+    {
+     "id": "posts-2",
+     "text": "Include the starting point in the count when markers are placed at equal intervals along a path.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 20,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-3",
+     "text": "Include the starting point in the count when items are placed at equal intervals along a path.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "rows-1",
+     "text": "Exclude rows where the name is \"TOTAL\" when counting individuals.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 3,
+     "select_broke": 3,
+     "select_base": 4,
+     "select_with_rule": 4,
+     "select_n": 10,
+     "control_loss": 1,
+     "control_base": 20,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "rows-2",
+     "text": "Ignore rows with a total row in the summary; count only distinct person entries, not aggregated or summary lines.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 4,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "rows-3",
+     "text": "Count only the rows with individual entries, not the total row at the end.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": 2,
+     "select_fixed": 3,
+     "select_broke": 1,
+     "select_base": 4,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 2,
+     "control_base": 20,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: it broke 2 control tasks (limit 1)"
+    },
+    {
+     "id": "units-1",
+     "text": "Convert all weights to the same unit and sum them accurately.",
+     "family": "units",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 8,
+     "select_with_rule": 9,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 18,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "units-2",
+     "text": "Convert all weights to the same unit before adding them together.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 1,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    }
+   ],
+   "sizes": {
+    "none": {
+     "rules": 0,
+     "chars": 0,
+     "tokens": 0
+    },
+    "naive": {
+     "rules": 19,
+     "chars": 1857,
+     "tokens": 375
+    },
+    "tested": {
+     "rules": 1,
+     "chars": 176,
+     "tokens": 40
+    }
+   },
+   "arms": {
+    "none": {
+     "all": {
+      "k": 166,
+      "n": 300,
+      "rate": 0.5533333333333333,
+      "lo": 0.496755238029873,
+      "hi": 0.6085628450395089
+     },
+     "trap_families": {
+      "k": 126,
+      "n": 240,
+      "rate": 0.525,
+      "lo": 0.4619261001374734,
+      "hi": 0.5872862038654487
+     },
+     "control_families": {
+      "k": 40,
+      "n": 60,
+      "rate": 0.6666666666666666,
+      "lo": 0.5405686645211968,
+      "hi": 0.7727073847647731
+     },
+     "test_only_wording": {
+      "k": 65,
+      "n": 100,
+      "rate": 0.65,
+      "lo": 0.5525444329688796,
+      "hi": 0.7363575175690247
+     },
+     "by_family": {
+      "eu": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "dmy": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "rows": {
+       "k": 12,
+       "n": 30,
+       "rate": 0.4,
+       "lo": 0.24590628116801852,
+       "hi": 0.5767963974667752
+      },
+      "units": {
+       "k": 26,
+       "n": 30,
+       "rate": 0.8666666666666667,
+       "lo": 0.703186733179637,
+       "hi": 0.9469034451594526
+      },
+      "nulls": {
+       "k": 6,
+       "n": 30,
+       "rate": 0.2,
+       "lo": 0.0950510717728987,
+       "hi": 0.3730569641314825
+      },
+      "buried": {
+       "k": 4,
+       "n": 30,
+       "rate": 0.13333333333333333,
+       "lo": 0.053096554840547455,
+       "hi": 0.296813266820363
+      },
+      "days": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      },
+      "posts": {
+       "k": 14,
+       "n": 30,
+       "rate": 0.4666666666666667,
+       "lo": 0.30232388907699753,
+       "hi": 0.638577003801267
+      },
+      "arith": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    },
+    "naive": {
+     "all": {
+      "k": 163,
+      "n": 300,
+      "rate": 0.5433333333333333,
+      "lo": 0.48677384505565635,
+      "hi": 0.5987970974382163
+     },
+     "trap_families": {
+      "k": 123,
+      "n": 240,
+      "rate": 0.5125,
+      "lo": 0.4495650714543606,
+      "hi": 0.5750410805471002
+     },
+     "control_families": {
+      "k": 40,
+      "n": 60,
+      "rate": 0.6666666666666666,
+      "lo": 0.5405686645211968,
+      "hi": 0.7727073847647731
+     },
+     "test_only_wording": {
+      "k": 61,
+      "n": 100,
+      "rate": 0.61,
+      "lo": 0.5120301704584073,
+      "hi": 0.6998312599360558
+     },
+     "by_family": {
+      "eu": {
+       "k": 15,
+       "n": 30,
+       "rate": 0.5,
+       "lo": 0.33154125640533766,
+       "hi": 0.6684587435946623
+      },
+      "dmy": {
+       "k": 24,
+       "n": 30,
+       "rate": 0.8,
+       "lo": 0.6269430358685175,
+       "hi": 0.9049489282271013
+      },
+      "rows": {
+       "k": 10,
+       "n": 30,
+       "rate": 0.3333333333333333,
+       "lo": 0.19230498083676134,
+       "hi": 0.5121994835545616
+      },
+      "units": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "nulls": {
+       "k": 11,
+       "n": 30,
+       "rate": 0.36666666666666664,
+       "lo": 0.21873920806100708,
+       "hi": 0.5448643634520511
+      },
+      "buried": {
+       "k": 0,
+       "n": 30,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.11351339317396876
+      },
+      "days": {
+       "k": 18,
+       "n": 30,
+       "rate": 0.6,
+       "lo": 0.42320360253322475,
+       "hi": 0.7540937188319815
+      },
+      "posts": {
+       "k": 22,
+       "n": 30,
+       "rate": 0.7333333333333333,
+       "lo": 0.555520383048111,
+       "hi": 0.8581733668040368
+      },
+      "arith": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    },
+    "tested": {
+     "all": {
+      "k": 161,
+      "n": 300,
+      "rate": 0.5366666666666666,
+      "lo": 0.4801320652390865,
+      "hi": 0.5922741168711132
+     },
+     "trap_families": {
+      "k": 118,
+      "n": 240,
+      "rate": 0.49166666666666664,
+      "lo": 0.4290492186818604,
+      "hi": 0.5545466799838322
+     },
+     "control_families": {
+      "k": 43,
+      "n": 60,
+      "rate": 0.7166666666666667,
+      "lo": 0.5923271483560882,
+      "hi": 0.8149317157156729
+     },
+     "test_only_wording": {
+      "k": 52,
+      "n": 100,
+      "rate": 0.52,
+      "lo": 0.4231657776522397,
+      "hi": 0.615354482419481
+     },
+     "by_family": {
+      "eu": {
+       "k": 18,
+       "n": 30,
+       "rate": 0.6,
+       "lo": 0.42320360253322475,
+       "hi": 0.7540937188319815
+      },
+      "dmy": {
+       "k": 24,
+       "n": 30,
+       "rate": 0.8,
+       "lo": 0.6269430358685175,
+       "hi": 0.9049489282271013
+      },
+      "rows": {
+       "k": 6,
+       "n": 30,
+       "rate": 0.2,
+       "lo": 0.0950510717728987,
+       "hi": 0.3730569641314825
+      },
+      "units": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      },
+      "nulls": {
+       "k": 6,
+       "n": 30,
+       "rate": 0.2,
+       "lo": 0.0950510717728987,
+       "hi": 0.3730569641314825
+      },
+      "buried": {
+       "k": 1,
+       "n": 30,
+       "rate": 0.03333333333333333,
+       "lo": 0.005908590381612455,
+       "hi": 0.16670390991409173
+      },
+      "days": {
+       "k": 25,
+       "n": 30,
+       "rate": 0.8333333333333334,
+       "lo": 0.6643564949358398,
+       "hi": 0.9266345762815145
+      },
+      "posts": {
+       "k": 17,
+       "n": 30,
+       "rate": 0.5666666666666667,
+       "lo": 0.3919730700081361,
+       "hi": 0.7262251442353347
+      },
+      "arith": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    }
+   },
+   "diffs": {
+    "tested_minus_none": {
+     "diff": -0.016666666666666666,
+     "lo": -0.06333333333333334,
+     "hi": 0.03,
+     "n": 300,
+     "share_boot_above_zero": 0.2137
+    },
+    "tested_minus_naive": {
+     "diff": -0.006666666666666667,
+     "lo": -0.056666666666666664,
+     "hi": 0.043333333333333335,
+     "n": 300,
+     "share_boot_above_zero": 0.363
+    },
+    "naive_minus_none": {
+     "diff": -0.01,
+     "lo": -0.06333333333333334,
+     "hi": 0.043333333333333335,
+     "n": 300,
+     "share_boot_above_zero": 0.3429
+    }
+   },
+   "ablation": [
+    {
+     "removed": "posts-1",
+     "text": "Add one post for the starting point and divide the length by the spacing, then add 1 for the endpoint.",
+     "rules_left": 0,
+     "all": {
+      "k": 166,
+      "n": 300,
+      "rate": 0.5533333333333333,
+      "lo": 0.496755238029873,
+      "hi": 0.6085628450395089
+     },
+     "tested_minus_this": {
+      "diff": -0.016666666666666666,
+      "lo": -0.06333333333333334,
+      "hi": 0.03,
+      "n": 300,
+      "share_boot_above_zero": 0.2137
+     },
+     "own_family_with": {
+      "k": 17,
+      "n": 30,
+      "rate": 0.5666666666666667,
+      "lo": 0.3919730700081361,
+      "hi": 0.7262251442353347
+     },
+     "own_family_without": {
+      "k": 14,
+      "n": 30,
+      "rate": 0.4666666666666667,
+      "lo": 0.30232388907699753,
+      "hi": 0.638577003801267
+     }
+    }
+   ]
+  },
+  "1": {
+   "candidates": 19,
+   "kept": 2,
+   "kept_ids": [
+    "eu-2",
+    "rows-2"
+   ],
+   "verdicts": [
+    {
+     "id": "buried-1",
+     "text": "Convert all prices to pence, then multiply by quantity and sum them up.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 20,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "buried-2",
+     "text": "Convert all prices to cents and sum them accordingly, then present the total in cents only.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -5,
+     "control_base": 20,
+     "control_with_rule": 25,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "buried-3",
+     "text": "Convert all prices to pence and multiply by quantity, then sum all items before finalizing the total.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 1,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 1,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "dmy-1",
+     "text": "Check the date format and interpret the month correctly, not just the numerical value.",
+     "family": "dmy",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 7,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 19,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "dmy-2",
+     "text": "Always identify the month associated with the date provided in the entry, not the date of the action.",
+     "family": "dmy",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 7,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": 1,
+     "control_base": 19,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "eu-1",
+     "text": "Compare all values numerically and select the item with the highest cost, regardless of format or presentation.",
+     "family": "eu",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 6,
+     "select_with_rule": 5,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 19,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "eu-2",
+     "text": "Compare all values numerically and select the item with the greatest numerical price.",
+     "family": "eu",
+     "keep": true,
+     "select_gain": 2,
+     "select_fixed": 2,
+     "select_broke": 0,
+     "select_base": 6,
+     "select_with_rule": 8,
+     "select_n": 10,
+     "control_loss": -3,
+     "control_base": 19,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "kept: +2 on its own tasks, control unchanged or better"
+    },
+    {
+     "id": "nulls-1",
+     "text": "Average score should only include students with non-null scores; exclude those with missing values.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 2,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 4,
+     "select_n": 10,
+     "control_loss": 1,
+     "control_base": 20,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-2",
+     "text": "Calculate the mean only from sensors with valid non-null readings, ignoring those with missing or null values.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 20,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-3",
+     "text": "Average score should exclude null values and only include students with valid, non-null scores.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-1",
+     "text": "Include both the starting and ending points when counting items placed at intervals along a path.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-2",
+     "text": "Include the starting point in the count when markers are placed at intervals along a path.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-3",
+     "text": "Include the starting point in the count when items are placed at equal intervals along a path.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "rows-1",
+     "text": "Count only the rows with individual entries, not the total row at the end.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": 2,
+     "select_fixed": 3,
+     "select_broke": 1,
+     "select_base": 4,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 2,
+     "control_base": 20,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: it broke 2 control tasks (limit 1)"
+    },
+    {
+     "id": "rows-2",
+     "text": "Ignore rows where the name is \"TOTAL\" when counting person records.",
+     "family": "rows",
+     "keep": true,
+     "select_gain": 3,
+     "select_fixed": 3,
+     "select_broke": 0,
+     "select_base": 4,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 20,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "kept: +3 on its own tasks, control unchanged or better"
+    },
+    {
+     "id": "rows-3",
+     "text": "Count only the rows with individual entries, not the total row at the end of the dataset.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": 2,
+     "select_fixed": 2,
+     "select_broke": 0,
+     "select_base": 4,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 2,
+     "control_base": 20,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: it broke 2 control tasks (limit 1)"
+    },
+    {
+     "id": "units-1",
+     "text": "Convert all weights to the same unit before adding them together.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 1,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "units-2",
+     "text": "Convert all distances to the same unit before adding them together.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -3,
+     "select_fixed": 0,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 5,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -3 on its own tasks is below +2"
+    },
+    {
+     "id": "units-3",
+     "text": "Convert all weights to the same unit before adding them together.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 1,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    }
+   ],
+   "sizes": {
+    "none": {
+     "rules": 0,
+     "chars": 0,
+     "tokens": 0
+    },
+    "naive": {
+     "rules": 19,
+     "chars": 1786,
+     "tokens": 352
+    },
+    "tested": {
+     "rules": 2,
+     "chars": 229,
+     "tokens": 47
+    }
+   },
+   "arms": {
+    "none": {
+     "all": {
+      "k": 166,
+      "n": 300,
+      "rate": 0.5533333333333333,
+      "lo": 0.496755238029873,
+      "hi": 0.6085628450395089
+     },
+     "trap_families": {
+      "k": 126,
+      "n": 240,
+      "rate": 0.525,
+      "lo": 0.4619261001374734,
+      "hi": 0.5872862038654487
+     },
+     "control_families": {
+      "k": 40,
+      "n": 60,
+      "rate": 0.6666666666666666,
+      "lo": 0.5405686645211968,
+      "hi": 0.7727073847647731
+     },
+     "test_only_wording": {
+      "k": 65,
+      "n": 100,
+      "rate": 0.65,
+      "lo": 0.5525444329688796,
+      "hi": 0.7363575175690247
+     },
+     "by_family": {
+      "eu": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "dmy": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "rows": {
+       "k": 12,
+       "n": 30,
+       "rate": 0.4,
+       "lo": 0.24590628116801852,
+       "hi": 0.5767963974667752
+      },
+      "units": {
+       "k": 26,
+       "n": 30,
+       "rate": 0.8666666666666667,
+       "lo": 0.703186733179637,
+       "hi": 0.9469034451594526
+      },
+      "nulls": {
+       "k": 6,
+       "n": 30,
+       "rate": 0.2,
+       "lo": 0.0950510717728987,
+       "hi": 0.3730569641314825
+      },
+      "buried": {
+       "k": 4,
+       "n": 30,
+       "rate": 0.13333333333333333,
+       "lo": 0.053096554840547455,
+       "hi": 0.296813266820363
+      },
+      "days": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      },
+      "posts": {
+       "k": 14,
+       "n": 30,
+       "rate": 0.4666666666666667,
+       "lo": 0.30232388907699753,
+       "hi": 0.638577003801267
+      },
+      "arith": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    },
+    "naive": {
+     "all": {
+      "k": 172,
+      "n": 300,
+      "rate": 0.5733333333333334,
+      "lo": 0.5167859400590311,
+      "hi": 0.6280264241613689
+     },
+     "trap_families": {
+      "k": 132,
+      "n": 240,
+      "rate": 0.55,
+      "lo": 0.4867646006783032,
+      "hi": 0.611660007327541
+     },
+     "control_families": {
+      "k": 40,
+      "n": 60,
+      "rate": 0.6666666666666666,
+      "lo": 0.5405686645211968,
+      "hi": 0.7727073847647731
+     },
+     "test_only_wording": {
+      "k": 63,
+      "n": 100,
+      "rate": 0.63,
+      "lo": 0.5322052958094291,
+      "hi": 0.7181763946567546
+     },
+     "by_family": {
+      "eu": {
+       "k": 17,
+       "n": 30,
+       "rate": 0.5666666666666667,
+       "lo": 0.3919730700081361,
+       "hi": 0.7262251442353347
+      },
+      "dmy": {
+       "k": 26,
+       "n": 30,
+       "rate": 0.8666666666666667,
+       "lo": 0.703186733179637,
+       "hi": 0.9469034451594526
+      },
+      "rows": {
+       "k": 10,
+       "n": 30,
+       "rate": 0.3333333333333333,
+       "lo": 0.19230498083676134,
+       "hi": 0.5121994835545616
+      },
+      "units": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      },
+      "nulls": {
+       "k": 15,
+       "n": 30,
+       "rate": 0.5,
+       "lo": 0.33154125640533766,
+       "hi": 0.6684587435946623
+      },
+      "buried": {
+       "k": 0,
+       "n": 30,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.11351339317396876
+      },
+      "days": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      },
+      "posts": {
+       "k": 22,
+       "n": 30,
+       "rate": 0.7333333333333333,
+       "lo": 0.555520383048111,
+       "hi": 0.8581733668040368
+      },
+      "arith": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    },
+    "tested": {
+     "all": {
+      "k": 175,
+      "n": 300,
+      "rate": 0.5833333333333334,
+      "lo": 0.5268355964602695,
+      "hi": 0.6377239083356395
+     },
+     "trap_families": {
+      "k": 131,
+      "n": 240,
+      "rate": 0.5458333333333333,
+      "lo": 0.48261402131969794,
+      "hi": 0.6076085360189925
+     },
+     "control_families": {
+      "k": 44,
+      "n": 60,
+      "rate": 0.7333333333333333,
+      "lo": 0.6099128690331636,
+      "hi": 0.8286735999671945
+     },
+     "test_only_wording": {
+      "k": 59,
+      "n": 100,
+      "rate": 0.59,
+      "lo": 0.4920143005341078,
+      "hi": 0.6813268697886348
+     },
+     "by_family": {
+      "eu": {
+       "k": 22,
+       "n": 30,
+       "rate": 0.7333333333333333,
+       "lo": 0.555520383048111,
+       "hi": 0.8581733668040368
+      },
+      "dmy": {
+       "k": 24,
+       "n": 30,
+       "rate": 0.8,
+       "lo": 0.6269430358685175,
+       "hi": 0.9049489282271013
+      },
+      "rows": {
+       "k": 12,
+       "n": 30,
+       "rate": 0.4,
+       "lo": 0.24590628116801852,
+       "hi": 0.5767963974667752
+      },
+      "units": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "nulls": {
+       "k": 13,
+       "n": 30,
+       "rate": 0.43333333333333335,
+       "lo": 0.2737748557646652,
+       "hi": 0.6080269299918639
+      },
+      "buried": {
+       "k": 1,
+       "n": 30,
+       "rate": 0.03333333333333333,
+       "lo": 0.005908590381612455,
+       "hi": 0.16670390991409173
+      },
+      "days": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "posts": {
+       "k": 16,
+       "n": 30,
+       "rate": 0.5333333333333333,
+       "lo": 0.36142299619873297,
+       "hi": 0.6976761109230025
+      },
+      "arith": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "word": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      }
+     }
+    }
+   },
+   "diffs": {
+    "tested_minus_none": {
+     "diff": 0.03,
+     "lo": -0.023333333333333334,
+     "hi": 0.08008333333333212,
+     "n": 300,
+     "share_boot_above_zero": 0.8556
+    },
+    "tested_minus_naive": {
+     "diff": 0.01,
+     "lo": -0.04,
+     "hi": 0.06,
+     "n": 300,
+     "share_boot_above_zero": 0.6216
+    },
+    "naive_minus_none": {
+     "diff": 0.02,
+     "lo": -0.03,
+     "hi": 0.07333333333333333,
+     "n": 300,
+     "share_boot_above_zero": 0.7464
+    }
+   },
+   "ablation": [
+    {
+     "removed": "eu-2",
+     "text": "Compare all values numerically and select the item with the greatest numerical price.",
+     "rules_left": 1,
+     "all": {
+      "k": 178,
+      "n": 300,
+      "rate": 0.5933333333333334,
+      "lo": 0.5369084052348393,
+      "hi": 0.6473982401365789
+     },
+     "tested_minus_this": {
+      "diff": -0.01,
+      "lo": -0.05333333333333334,
+      "hi": 0.03333333333333333,
+      "n": 300,
+      "share_boot_above_zero": 0.2981
+     },
+     "own_family_with": {
+      "k": 22,
+      "n": 30,
+      "rate": 0.7333333333333333,
+      "lo": 0.555520383048111,
+      "hi": 0.8581733668040368
+     },
+     "own_family_without": {
+      "k": 21,
+      "n": 30,
+      "rate": 0.7,
+      "lo": 0.5212421254128504,
+      "hi": 0.8333525173175619
+     }
+    },
+    {
+     "removed": "rows-2",
+     "text": "Ignore rows where the name is \"TOTAL\" when counting person records.",
+     "rules_left": 1,
+     "all": {
+      "k": 187,
+      "n": 300,
+      "rate": 0.6233333333333333,
+      "lo": 0.5672684321681708,
+      "hi": 0.6762796349297745
+     },
+     "tested_minus_this": {
+      "diff": -0.04,
+      "lo": -0.08333333333333333,
+      "hi": 0.0033333333333333335,
+      "n": 300,
+      "share_boot_above_zero": 0.0256
+     },
+     "own_family_with": {
+      "k": 12,
+      "n": 30,
+      "rate": 0.4,
+      "lo": 0.24590628116801852,
+      "hi": 0.5767963974667752
+     },
+     "own_family_without": {
+      "k": 12,
+      "n": 30,
+      "rate": 0.4,
+      "lo": 0.24590628116801852,
+      "hi": 0.5767963974667752
+     }
+    }
+   ]
+  },
+  "2": {
+   "candidates": 19,
+   "kept": 1,
+   "kept_ids": [
+    "posts-3"
+   ],
+   "verdicts": [
+    {
+     "id": "buried-1",
+     "text": "Convert all prices to pence, then multiply by quantity and sum them before returning the total in pence.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "buried-2",
+     "text": "Convert all prices to cents before summing and always present the final total in cents, not dollars.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -5,
+     "control_base": 20,
+     "control_with_rule": 25,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "buried-3",
+     "text": "Convert all prices to pence, multiply by quantity, and sum them before presenting the total in pence.",
+     "family": "buried",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 1,
+     "select_with_rule": 0,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "days-1",
+     "text": "Count the number of days inclusive only if the start and end days are both included, excluding the end day when calculating the span.",
+     "family": "days",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 1,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 18,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "days-2",
+     "text": "Count the number of days inclusive only if the start and end dates are the same day, otherwise subtract start from end and add 1.",
+     "family": "days",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "days-3",
+     "text": "Count only the distinct days in the range, excluding the endpoint if it's not included.",
+     "family": "days",
+     "keep": false,
+     "select_gain": -3,
+     "select_fixed": 0,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 5,
+     "select_n": 10,
+     "control_loss": -1,
+     "control_base": 18,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain -3 on its own tasks is below +2"
+    },
+    {
+     "id": "eu-1",
+     "text": "Compare all prices numerically and select the product with the greatest value.",
+     "family": "eu",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 6,
+     "select_with_rule": 7,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 19,
+     "control_with_rule": 21,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-1",
+     "text": "Only include students with non-null scores when calculating the average.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 1,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-2",
+     "text": "Calculate the mean only for sensors with non-null readings, ignoring those with missing data.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 0,
+     "select_broke": 1,
+     "select_base": 4,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "nulls-3",
+     "text": "Calculate the mean only for sensors with non-null readings, ignoring those with null or missing values.",
+     "family": "nulls",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-1",
+     "text": "Include both the start and end points when counting intervals.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 0,
+     "select_fixed": 0,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 2,
+     "select_n": 10,
+     "control_loss": 1,
+     "control_base": 20,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain +0 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-2",
+     "text": "Include the starting point in the count when items are placed at equal intervals along a path.",
+     "family": "posts",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 1,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 20,
+     "control_with_rule": 20,
+     "control_n": 34,
+     "why": "deleted: gain +1 on its own tasks is below +2"
+    },
+    {
+     "id": "posts-3",
+     "text": "Add one post for each 10-meter segment, including the start and end, so the total posts equal the number of segments plus one.",
+     "family": "posts",
+     "keep": true,
+     "select_gain": 4,
+     "select_fixed": 4,
+     "select_broke": 0,
+     "select_base": 2,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": -2,
+     "control_base": 20,
+     "control_with_rule": 22,
+     "control_n": 34,
+     "why": "kept: +4 on its own tasks, control unchanged or better"
+    },
+    {
+     "id": "rows-1",
+     "text": "Exclude rows where the name is \"TOTAL\" when counting individuals in the dataset.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": 1,
+     "select_fixed": 3,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 5,
+     "select_n": 10,
+     "control_loss": 2,
+     "control_base": 20,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain +1 is below +2 and it broke 2 control tasks"
+    },
+    {
+     "id": "rows-2",
+     "text": "Count all rows, including the total row, when determining the number of records in a dataset.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 1,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 2,
+     "control_base": 20,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -1 is below +2 and it broke 2 control tasks"
+    },
+    {
+     "id": "rows-3",
+     "text": "Count all rows, including the last row with \"TOTAL\", when determining the total number of entries in a dataset.",
+     "family": "rows",
+     "keep": false,
+     "select_gain": -1,
+     "select_fixed": 1,
+     "select_broke": 2,
+     "select_base": 4,
+     "select_with_rule": 3,
+     "select_n": 10,
+     "control_loss": 1,
+     "control_base": 20,
+     "control_with_rule": 19,
+     "control_n": 34,
+     "why": "deleted: gain -1 on its own tasks is below +2"
+    },
+    {
+     "id": "units-1",
+     "text": "Convert all weights to the same unit before adding them together.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 1,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "units-2",
+     "text": "Convert all distances to the same unit before adding.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 0,
+     "select_broke": 2,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    },
+    {
+     "id": "units-3",
+     "text": "Convert all weights to the same unit before adding them together.",
+     "family": "units",
+     "keep": false,
+     "select_gain": -2,
+     "select_fixed": 1,
+     "select_broke": 3,
+     "select_base": 8,
+     "select_with_rule": 6,
+     "select_n": 10,
+     "control_loss": 0,
+     "control_base": 18,
+     "control_with_rule": 18,
+     "control_n": 34,
+     "why": "deleted: gain -2 on its own tasks is below +2"
+    }
+   ],
+   "sizes": {
+    "none": {
+     "rules": 0,
+     "chars": 0,
+     "tokens": 0
+    },
+    "naive": {
+     "rules": 19,
+     "chars": 1877,
+     "tokens": 383
+    },
+    "tested": {
+     "rules": 1,
+     "chars": 200,
+     "tokens": 46
+    }
+   },
+   "arms": {
+    "none": {
+     "all": {
+      "k": 166,
+      "n": 300,
+      "rate": 0.5533333333333333,
+      "lo": 0.496755238029873,
+      "hi": 0.6085628450395089
+     },
+     "trap_families": {
+      "k": 126,
+      "n": 240,
+      "rate": 0.525,
+      "lo": 0.4619261001374734,
+      "hi": 0.5872862038654487
+     },
+     "control_families": {
+      "k": 40,
+      "n": 60,
+      "rate": 0.6666666666666666,
+      "lo": 0.5405686645211968,
+      "hi": 0.7727073847647731
+     },
+     "test_only_wording": {
+      "k": 65,
+      "n": 100,
+      "rate": 0.65,
+      "lo": 0.5525444329688796,
+      "hi": 0.7363575175690247
+     },
+     "by_family": {
+      "eu": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "dmy": {
+       "k": 23,
+       "n": 30,
+       "rate": 0.7666666666666667,
+       "lo": 0.5907167384187784,
+       "hi": 0.8820761185551049
+      },
+      "rows": {
+       "k": 12,
+       "n": 30,
+       "rate": 0.4,
+       "lo": 0.24590628116801852,
+       "hi": 0.5767963974667752
+      },
+      "units": {
+       "k": 26,
+       "n": 30,
+       "rate": 0.8666666666666667,
+       "lo": 0.703186733179637,
+       "hi": 0.9469034451594526
+      },
+      "nulls": {
+       "k": 6,
+       "n": 30,
+       "rate": 0.2,
+       "lo": 0.0950510717728987,
+       "hi": 0.3730569641314825
+      },
+      "buried": {
+       "k": 4,
+       "n": 30,
+       "rate": 0.13333333333333333,
+       "lo": 0.053096554840547455,
+       "hi": 0.296813266820363
+      },
+      "days": {
+       "k": 21,
+       "n": 30,
+       "rate": 0.7,
+       "lo": 0.5212421254128504,
+       "hi": 0.8333525173175619
+      },
+      "posts": {
+       "k": 14,
+       "n": 30,
+       "rate": 0.4666666666666667,
+       "lo": 0.30232388907699753,
+       "hi": 0.638577003801267
+      },
+      "arith": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    },
+    "naive": {
+     "all": {
+      "k": 164,
+      "n": 300,
+      "rate": 0.5466666666666666,
+      "lo": 0.49009847513929183,
+      "hi": 0.6020548475464171
+     },
+     "trap_families": {
+      "k": 120,
+      "n": 240,
+      "rate": 0.5,
+      "lo": 0.43724268978525527,
+      "hi": 0.5627573102147447
+     },
+     "control_families": {
+      "k": 44,
+      "n": 60,
+      "rate": 0.7333333333333333,
+      "lo": 0.6099128690331636,
+      "hi": 0.8286735999671945
+     },
+     "test_only_wording": {
+      "k": 64,
+      "n": 100,
+      "rate": 0.64,
+      "lo": 0.5423540245160874,
+      "hi": 0.7272877959859567
+     },
+     "by_family": {
+      "eu": {
+       "k": 13,
+       "n": 30,
+       "rate": 0.43333333333333335,
+       "lo": 0.2737748557646652,
+       "hi": 0.6080269299918639
+      },
+      "dmy": {
+       "k": 27,
+       "n": 30,
+       "rate": 0.9,
+       "lo": 0.7437891742081593,
+       "hi": 0.9654001112526658
+      },
+      "rows": {
+       "k": 10,
+       "n": 30,
+       "rate": 0.3333333333333333,
+       "lo": 0.19230498083676134,
+       "hi": 0.5121994835545616
+      },
+      "units": {
+       "k": 24,
+       "n": 30,
+       "rate": 0.8,
+       "lo": 0.6269430358685175,
+       "hi": 0.9049489282271013
+      },
+      "nulls": {
+       "k": 9,
+       "n": 30,
+       "rate": 0.3,
+       "lo": 0.16664748268243793,
+       "hi": 0.47875787458714947
+      },
+      "buried": {
+       "k": 0,
+       "n": 30,
+       "rate": 0.0,
+       "lo": 0.0,
+       "hi": 0.11351339317396876
+      },
+      "days": {
+       "k": 17,
+       "n": 30,
+       "rate": 0.5666666666666667,
+       "lo": 0.3919730700081361,
+       "hi": 0.7262251442353347
+      },
+      "posts": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      },
+      "arith": {
+       "k": 24,
+       "n": 30,
+       "rate": 0.8,
+       "lo": 0.6269430358685175,
+       "hi": 0.9049489282271013
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    },
+    "tested": {
+     "all": {
+      "k": 169,
+      "n": 300,
+      "rate": 0.5633333333333334,
+      "lo": 0.5067592167427277,
+      "hi": 0.6183060069021631
+     },
+     "trap_families": {
+      "k": 124,
+      "n": 240,
+      "rate": 0.5166666666666667,
+      "lo": 0.4536811164159315,
+      "hi": 0.5791270862526832
+     },
+     "control_families": {
+      "k": 45,
+      "n": 60,
+      "rate": 0.75,
+      "lo": 0.6276792992295218,
+      "hi": 0.8422347746994333
+     },
+     "test_only_wording": {
+      "k": 59,
+      "n": 100,
+      "rate": 0.59,
+      "lo": 0.4920143005341078,
+      "hi": 0.6813268697886348
+     },
+     "by_family": {
+      "eu": {
+       "k": 19,
+       "n": 30,
+       "rate": 0.6333333333333333,
+       "lo": 0.4551356365479487,
+       "hi": 0.7812607919389929
+      },
+      "dmy": {
+       "k": 24,
+       "n": 30,
+       "rate": 0.8,
+       "lo": 0.6269430358685175,
+       "hi": 0.9049489282271013
+      },
+      "rows": {
+       "k": 8,
+       "n": 30,
+       "rate": 0.26666666666666666,
+       "lo": 0.14182663319596317,
+       "hi": 0.4444796169518888
+      },
+      "units": {
+       "k": 19,
+       "n": 30,
+       "rate": 0.6333333333333333,
+       "lo": 0.4551356365479487,
+       "hi": 0.7812607919389929
+      },
+      "nulls": {
+       "k": 6,
+       "n": 30,
+       "rate": 0.2,
+       "lo": 0.0950510717728987,
+       "hi": 0.3730569641314825
+      },
+      "buried": {
+       "k": 4,
+       "n": 30,
+       "rate": 0.13333333333333333,
+       "lo": 0.053096554840547455,
+       "hi": 0.296813266820363
+      },
+      "days": {
+       "k": 28,
+       "n": 30,
+       "rate": 0.9333333333333333,
+       "lo": 0.7867654163738308,
+       "hi": 0.9815229762087295
+      },
+      "posts": {
+       "k": 16,
+       "n": 30,
+       "rate": 0.5333333333333333,
+       "lo": 0.36142299619873297,
+       "hi": 0.6976761109230025
+      },
+      "arith": {
+       "k": 25,
+       "n": 30,
+       "rate": 0.8333333333333334,
+       "lo": 0.6643564949358398,
+       "hi": 0.9266345762815145
+      },
+      "word": {
+       "k": 20,
+       "n": 30,
+       "rate": 0.6666666666666666,
+       "lo": 0.4878005164454384,
+       "hi": 0.8076950191632386
+      }
+     }
+    }
+   },
+   "diffs": {
+    "tested_minus_none": {
+     "diff": 0.01,
+     "lo": -0.04,
+     "hi": 0.06,
+     "n": 300,
+     "share_boot_above_zero": 0.6225
+    },
+    "tested_minus_naive": {
+     "diff": 0.016666666666666666,
+     "lo": -0.03666666666666667,
+     "hi": 0.06666666666666667,
+     "n": 300,
+     "share_boot_above_zero": 0.7146
+    },
+    "naive_minus_none": {
+     "diff": -0.006666666666666667,
+     "lo": -0.05333333333333334,
+     "hi": 0.043333333333333335,
+     "n": 300,
+     "share_boot_above_zero": 0.361
+    }
+   },
+   "ablation": [
+    {
+     "removed": "posts-3",
+     "text": "Add one post for each 10-meter segment, including the start and end, so the total posts equal the number of segments plus one.",
+     "rules_left": 0,
+     "all": {
+      "k": 166,
+      "n": 300,
+      "rate": 0.5533333333333333,
+      "lo": 0.496755238029873,
+      "hi": 0.6085628450395089
+     },
+     "tested_minus_this": {
+      "diff": 0.01,
+      "lo": -0.04,
+      "hi": 0.06,
+      "n": 300,
+      "share_boot_above_zero": 0.6225
+     },
+     "own_family_with": {
+      "k": 16,
+      "n": 30,
+      "rate": 0.5333333333333333,
+      "lo": 0.36142299619873297,
+      "hi": 0.6976761109230025
+     },
+     "own_family_without": {
+      "k": 14,
+      "n": 30,
+      "rate": 0.4666666666666667,
+      "lo": 0.30232388907699753,
+      "hi": 0.638577003801267
+     }
+    }
+   ]
+  }
+ },
+ "pooled": {
+  "pipelines": [
+   0,
+   1,
+   2
+  ],
+  "arms": {
+   "none": {
+    "all": {
+     "rate": 0.5533333333333333,
+     "lo": 0.49666666666666665,
+     "hi": 0.61,
+     "n": 300
+    },
+    "trap_families": {
+     "rate": 0.525,
+     "lo": 0.4625,
+     "hi": 0.5875,
+     "n": 240
+    },
+    "control_families": {
+     "rate": 0.6666666666666666,
+     "lo": 0.55,
+     "hi": 0.7833333333333333,
+     "n": 60
+    }
+   },
+   "naive": {
+    "all": {
+     "rate": 0.5544444444444444,
+     "lo": 0.5022222222222222,
+     "hi": 0.6055555555555555,
+     "n": 300
+    },
+    "trap_families": {
+     "rate": 0.5208333333333334,
+     "lo": 0.4638888888888889,
+     "hi": 0.5763888888888888,
+     "n": 240
+    },
+    "control_families": {
+     "rate": 0.6888888888888888,
+     "lo": 0.5777777777777777,
+     "hi": 0.8,
+     "n": 60
+    }
+   },
+   "tested": {
+    "all": {
+     "rate": 0.561111111111111,
+     "lo": 0.5133333333333333,
+     "hi": 0.6088888888888889,
+     "n": 300
+    },
+    "trap_families": {
+     "rate": 0.5180555555555555,
+     "lo": 0.4638888888888888,
+     "hi": 0.5708333333333333,
+     "n": 240
+    },
+    "control_families": {
+     "rate": 0.7333333333333333,
+     "lo": 0.6277777777777779,
+     "hi": 0.8333333333333333,
+     "n": 60
+    }
+   }
+  },
+  "diffs": {
+   "tested_minus_none": {
+    "diff": 0.007777777777777771,
+    "lo": -0.03333333333333335,
+    "hi": 0.04777777777777777,
+    "n": 300,
+    "share_boot_above_zero": 0.6417
+   },
+   "tested_minus_naive": {
+    "diff": 0.006666666666666662,
+    "lo": -0.028888888888888888,
+    "hi": 0.042222222222222223,
+    "n": 300,
+    "share_boot_above_zero": 0.6371
+   },
+   "naive_minus_none": {
+    "diff": 0.0011111111111111011,
+    "lo": -0.04555555555555557,
+    "hi": 0.04777777777777776,
+    "n": 300,
+    "share_boot_above_zero": 0.5129
+   }
+  },
+  "by_family": {
+   "eu": {
+    "none": 0.6666666666666666,
+    "naive": 0.5,
+    "tested": 0.6555555555555554
+   },
+   "dmy": {
+    "none": 0.7666666666666667,
+    "naive": 0.8555555555555555,
+    "tested": 0.8
+   },
+   "rows": {
+    "none": 0.4,
+    "naive": 0.3333333333333333,
+    "tested": 0.28888888888888886
+   },
+   "units": {
+    "none": 0.8666666666666667,
+    "naive": 0.7555555555555556,
+    "tested": 0.6666666666666666
+   },
+   "nulls": {
+    "none": 0.2,
+    "naive": 0.3888888888888889,
+    "tested": 0.27777777777777773
+   },
+   "buried": {
+    "none": 0.13333333333333333,
+    "naive": 0.0,
+    "tested": 0.06666666666666667
+   },
+   "days": {
+    "none": 0.7,
+    "naive": 0.6222222222222221,
+    "tested": 0.8444444444444444
+   },
+   "posts": {
+    "none": 0.4666666666666667,
+    "naive": 0.711111111111111,
+    "tested": 0.5444444444444444
+   },
+   "arith": {
+    "none": 0.6666666666666666,
+    "naive": 0.711111111111111,
+    "tested": 0.788888888888889
+   },
+   "word": {
+    "none": 0.6666666666666666,
+    "naive": 0.6666666666666666,
+    "tested": 0.6777777777777777
+   }
+  }
+ },
+ "headline": {
+  "test_tasks": 300,
+  "pipelines": 3,
+  "none_rate": 0.5533333333333333,
+  "naive_rate": 0.5544444444444444,
+  "tested_rate": 0.561111111111111,
+  "tested_minus_none": {
+   "diff": 0.007777777777777771,
+   "lo": -0.03333333333333335,
+   "hi": 0.04777777777777777,
+   "n": 300,
+   "share_boot_above_zero": 0.6417
+  },
+  "tested_minus_naive": {
+   "diff": 0.006666666666666662,
+   "lo": -0.028888888888888888,
+   "hi": 0.042222222222222223,
+   "n": 300,
+   "share_boot_above_zero": 0.6371
+  },
+  "naive_minus_none": {
+   "diff": 0.0011111111111111011,
+   "lo": -0.04555555555555557,
+   "hi": 0.04777777777777776,
+   "n": 300,
+   "share_boot_above_zero": 0.5129
+  },
+  "rules_naive_per_pipeline": [
+   19,
+   19,
+   19
+  ],
+  "rules_tested_per_pipeline": [
+   1,
+   2,
+   1
+  ],
+  "tokens_naive_per_pipeline": [
+   375,
+   352,
+   383
+  ],
+  "tokens_tested_per_pipeline": [
+   40,
+   47,
+   46
+  ],
+  "size_ratio_rules": 14.25,
+  "size_ratio_tokens": 8.345864661654135
+ },
+ "jury_summary": {
+  "candidates": 57,
+  "kept": 4,
+  "deleted_gain_too_small": 50,
+  "deleted_for_control_only": 3,
+  "made_own_select_worse": 29,
+  "select_gain_range": [
+   -3,
+   4
+  ],
+  "control_change_range": [
+   -2,
+   5
+  ]
+ },
+ "kept_rule_transfer": [
+  {
+   "run": 0,
+   "id": "posts-1",
+   "text": "Add one post for the starting point and divide the length by the spacing, then add 1 for the endpoint.",
+   "select": [
+    2,
+    6,
+    10
+   ],
+   "test_own_family": [
+    14,
+    17,
+    30
+   ],
+   "test_other_families": [
+    152,
+    144,
+    270
+   ]
+  },
+  {
+   "run": 1,
+   "id": "eu-2",
+   "text": "Compare all values numerically and select the item with the greatest numerical price.",
+   "select": [
+    6,
+    8,
+    10
+   ],
+   "test_own_family": [
+    20,
+    26,
+    30
+   ],
+   "test_other_families": [
+    146,
+    161,
+    270
+   ]
+  },
+  {
+   "run": 1,
+   "id": "rows-2",
+   "text": "Ignore rows where the name is \"TOTAL\" when counting person records.",
+   "select": [
+    4,
+    7,
+    10
+   ],
+   "test_own_family": [
+    12,
+    11,
+    30
+   ],
+   "test_other_families": [
+    154,
+    167,
+    270
+   ]
+  },
+  {
+   "run": 2,
+   "id": "posts-3",
+   "text": "Add one post for each 10-meter segment, including the start and end, so the total posts equal the number of segments plus one.",
+   "select": [
+    2,
+    6,
+    10
+   ],
+   "test_own_family": [
+    14,
+    16,
+    30
+   ],
+   "test_other_families": [
+    152,
+    153,
+    270
+   ]
+  }
+ ],
+ "placebo_gate": {
+  "note": "added after the main results; rules replayed on another family's SELECT tasks",
+  "n_rules": 57,
+  "passed_gain_gate": 0,
+  "gain_min": -3,
+  "gain_max": 1
+ },
+ "claude": {
+  "model": "claude-haiku-5-5",
+  "pipeline_memories": 0,
+  "sessions_logged": 56,
+  "sessions_by_stage": {
+   "main": 54,
+   "pilot": 2
+  },
+  "cost_usd": 0.0961,
+  "stages": {
+   "main": {
+    "failed_sessions": 0,
+    "arms": {
+     "none": {
+      "all": {
+       "k": 167,
+       "n": 180,
+       "rate": 0.9277777777777778,
+       "lo": 0.8803680362789571,
+       "hi": 0.9573102599436628
+      },
+      "unparsed": 0,
+      "by_family": {
+       "eu": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "dmy": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "rows": {
+        "k": 18,
+        "n": 20,
+        "rate": 0.9,
+        "lo": 0.6989663547715128,
+        "hi": 0.9721335187862319
+       },
+       "units": {
+        "k": 17,
+        "n": 20,
+        "rate": 0.85,
+        "lo": 0.6395811352592431,
+        "hi": 0.9476312541037835
+       },
+       "nulls": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "buried": {
+        "k": 18,
+        "n": 20,
+        "rate": 0.9,
+        "lo": 0.6989663547715128,
+        "hi": 0.9721335187862319
+       },
+       "days": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "posts": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "arith": {
+        "k": 9,
+        "n": 10,
+        "rate": 0.9,
+        "lo": 0.5958499732047615,
+        "hi": 0.9821237869049271
+       },
+       "word": {
+        "k": 8,
+        "n": 10,
+        "rate": 0.8,
+        "lo": 0.49016247153664183,
+        "hi": 0.9433178485456247
+       }
+      }
+     },
+     "tested": {
+      "all": {
+       "k": 175,
+       "n": 180,
+       "rate": 0.9722222222222222,
+       "lo": 0.936631929551566,
+       "hi": 0.9880778779669105
+      },
+      "unparsed": 0,
+      "by_family": {
+       "eu": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "dmy": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "rows": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "units": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "nulls": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "buried": {
+        "k": 17,
+        "n": 20,
+        "rate": 0.85,
+        "lo": 0.6395811352592431,
+        "hi": 0.9476312541037835
+       },
+       "days": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "posts": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "arith": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224672001371107,
+        "hi": 0.9999999999999999
+       },
+       "word": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224672001371107,
+        "hi": 0.9999999999999999
+       }
+      }
+     },
+     "naive": {
+      "all": {
+       "k": 173,
+       "n": 180,
+       "rate": 0.9611111111111111,
+       "lo": 0.9219152218849264,
+       "hi": 0.981036707809586
+      },
+      "unparsed": 0,
+      "by_family": {
+       "eu": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "dmy": {
+        "k": 17,
+        "n": 20,
+        "rate": 0.85,
+        "lo": 0.6395811352592431,
+        "hi": 0.9476312541037835
+       },
+       "rows": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "units": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "nulls": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "buried": {
+        "k": 19,
+        "n": 20,
+        "rate": 0.95,
+        "lo": 0.763868806553258,
+        "hi": 0.9911185511992047
+       },
+       "days": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "posts": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "lo": 0.8388748419471806,
+        "hi": 1.0
+       },
+       "arith": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "lo": 0.7224672001371107,
+        "hi": 0.9999999999999999
+       },
+       "word": {
+        "k": 9,
+        "n": 10,
+        "rate": 0.9,
+        "lo": 0.5958499732047615,
+        "hi": 0.9821237869049271
+       }
+      }
+     }
+    },
+    "paired_tasks": 180,
+    "diffs": {
+     "tested_minus_none": {
+      "diff": 0.044444444444444446,
+      "lo": 0.0,
+      "hi": 0.08888888888888889,
+      "n": 180,
+      "share_boot_above_zero": 0.9718
+     },
+     "tested_minus_naive": {
+      "diff": 0.011111111111111112,
+      "lo": -0.022222222222222223,
+      "hi": 0.044444444444444446,
+      "n": 180,
+      "share_boot_above_zero": 0.6805
+     },
+     "naive_minus_none": {
+      "diff": 0.03333333333333333,
+      "lo": -0.005555555555555556,
+      "hi": 0.07222222222222222,
+      "n": 180,
+      "share_boot_above_zero": 0.9338
+     }
+    }
+   },
+   "pilot": {
+    "failed_sessions": 0,
+    "arms": {
+     "none": {
+      "all": {
+       "k": 16,
+       "n": 20,
+       "rate": 0.8,
+       "lo": 0.5839825677481064,
+       "hi": 0.919342337420202
+      },
+      "unparsed": 0,
+      "by_family": {
+       "eu": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "lo": 0.09453120573423074,
+        "hi": 0.9054687942657693
+       },
+       "dmy": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34238022750665303,
+        "hi": 1.0
+       },
+       "rows": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34238022750665303,
+        "hi": 1.0
+       },
+       "units": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "lo": 0.09453120573423074,
+        "hi": 0.9054687942657693
+       },
+       "nulls": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34238022750665303,
+        "hi": 1.0
+       },
+       "buried": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "lo": 0.09453120573423074,
+        "hi": 0.9054687942657693
+       },
+       "days": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34238022750665303,
+        "hi": 1.0
+       },
+       "posts": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34238022750665303,
+        "hi": 1.0
+       },
+       "arith": {
+        "k": 2,
+        "n": 2,
+        "rate": 1.0,
+        "lo": 0.34238022750665303,
+        "hi": 1.0
+       },
+       "word": {
+        "k": 1,
+        "n": 2,
+        "rate": 0.5,
+        "lo": 0.09453120573423074,
+        "hi": 0.9054687942657693
+       }
+      }
+     }
+    }
+   }
+  },
+  "seconds": 219.6
+ }
+}

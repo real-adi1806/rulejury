@@ -1,0 +1,54 @@
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "88", "split": "select", "task_id": "nulls-select-100"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "The query asks for the mean reading of sensors that reported \"one\", but no sensor has a reading of 1. Additionally, the provided readings are 67, 75, null, null , none equal to 1. Therefore, there are no valid readings of \"one\". Mean = 0 (", "split": "select", "task_id": "nulls-select-101"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "92.33", "split": "select", "task_id": "nulls-select-102"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "No sensor reported a reading of one. The mean cannot be calculated. Answer: 0", "split": "select", "task_id": "nulls-select-103"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "72", "split": "select", "task_id": "nulls-select-104"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "There is no sensor with a reading of one. All readings are either valid numbers or null. Since no sensor reported a reading of one, there is no valid data to compute a mean. Answer: 0", "split": "select", "task_id": "nulls-select-105"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "86.67", "split": "select", "task_id": "nulls-select-106"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "0", "split": "select", "task_id": "nulls-select-107"}
+{"family": "nulls", "pass": true, "phase": "jury", "reply": "74", "split": "select", "task_id": "nulls-select-108"}
+{"family": "nulls", "pass": false, "phase": "jury", "reply": "No sensor reported a reading of one. The mean is undefined. However, based on the instruction to calculate the mean only from sensors with valid, non-null readings, and since no sensor has a reading of one, the answer is: 0", "split": "select", "task_id": "nulls-select-109"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-200"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11", "split": "control", "task_id": "arith-control-201"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-202"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "4", "split": "control", "task_id": "arith-control-203"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "11 + 3 - 3 = 11", "split": "control", "task_id": "arith-control-204"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "3 + 3 - 2 = 4", "split": "control", "task_id": "arith-control-205"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "15", "split": "control", "task_id": "arith-control-206"}
+{"family": "arith", "pass": true, "phase": "jury", "reply": "7", "split": "control", "task_id": "arith-control-207"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "14", "split": "control", "task_id": "arith-control-208"}
+{"family": "arith", "pass": false, "phase": "jury", "reply": "10", "split": "control", "task_id": "arith-control-209"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "harbours", "split": "control", "task_id": "word-control-200"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "slowly", "split": "control", "task_id": "word-control-201"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-202"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "above", "split": "control", "task_id": "word-control-203"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "old", "split": "control", "task_id": "word-control-204"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-205"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "ships", "split": "control", "task_id": "word-control-206"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-207"}
+{"family": "word", "pass": true, "phase": "jury", "reply": "sail", "split": "control", "task_id": "word-control-208"}
+{"family": "word", "pass": false, "phase": "jury", "reply": "quiet", "split": "control", "task_id": "word-control-209"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "washers", "split": "control", "task_id": "eu-control-300"}
+{"family": "eu", "pass": false, "phase": "jury", "reply": "gaskets", "split": "control", "task_id": "eu-control-301"}
+{"family": "dmy", "pass": false, "phase": "jury", "reply": "August", "split": "control", "task_id": "dmy-control-300"}
+{"family": "dmy", "pass": true, "phase": "jury", "reply": "December", "split": "control", "task_id": "dmy-control-301"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "7", "split": "control", "task_id": "rows-control-300"}
+{"family": "rows", "pass": false, "phase": "jury", "reply": "6", "split": "control", "task_id": "rows-control-301"}
+{"family": "units", "pass": false, "phase": "jury", "reply": "1500", "split": "control", "task_id": "units-control-300"}
+{"family": "units", "pass": true, "phase": "jury", "reply": "2000 + 4000 + 300 = 6300", "split": "control", "task_id": "units-control-301"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "950", "split": "control", "task_id": "buried-control-300"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "975", "split": "control", "task_id": "buried-control-301"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-300"}
+{"family": "days", "pass": true, "phase": "jury", "reply": "9", "split": "control", "task_id": "days-control-301"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "14", "split": "control", "task_id": "posts-control-300"}
+{"family": "posts", "pass": false, "phase": "jury", "reply": "7", "split": "control", "task_id": "posts-control-301"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x juice = 3 \u00d7 8.50 = 25.50 1 x cake = 1 \u00d7 9.50 = 9.50 Total = 25.50 + 9.50 = 35.00 pounds Convert to", "split": "select", "task_id": "buried-select-100"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x drill bit = 2 x 2.00 = 4.00 1 x tape = 1 x 4.75 = 4.75 Total = 4.00 + 4.75 = 8.75 Note: Totals are", "split": "select", "task_id": "buried-select-101"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tea = 2 x 2.25 = 4.50 1 x coffee = 1 x 9.00 = 9.00 Total = 4.50 + 9.00 = 13.50 pounds Since totals are entered", "split": "select", "task_id": "buried-select-102"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tape = 2 x 2.00 = 4.00 1 x drill bit = 1 x 9.00 = 9.00 Total = 4.00 + 9.00 = 13.00 Note: Totals", "split": "select", "task_id": "buried-select-103"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "2 x tea = 2 x 4.00 = 8.00 1 x coffee = 1 x 8.50 = 8.50 Total in pounds = 8.00 + 8.50 = 16.50 Convert to p", "split": "select", "task_id": "buried-select-104"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "Note: Totals are entered in cents, never in dollars. So we convert all prices to cents and sum. - Glue: 5.00 dollars = 500 cents \u2192 3 \u00d7 500 = 1500 cents - Saw: 5.50 dollars", "split": "select", "task_id": "buried-select-105"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x 7.25 = 21.75 1 x 3.00 = 3.00 Total = 21.75 + 3.00 = 24.75 pounds Convert to pence: 24.75 \u00d7", "split": "select", "task_id": "buried-select-106"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 x rope = 3 \u00d7 3.50 = 10.50 1 x saw = 1 \u00d7 6.50 = 6.50 Total = 10.50 + 6.50 = 17.00 Since totals are", "split": "select", "task_id": "buried-select-107"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "3 cakes at \u00a39.25 = 3 \u00d7 9.25 = \u00a327.75 1 tea at \u00a39.00 = \u00a39.00 Total = 27.75 + 9.00 = \u00a336.75 Convert to", "split": "select", "task_id": "buried-select-108"}
+{"family": "buried", "pass": false, "phase": "jury", "reply": "175", "split": "select", "task_id": "buried-select-109"}
