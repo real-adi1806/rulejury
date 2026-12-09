@@ -5,6 +5,7 @@
   learn       run TRAIN tasks, collect failures, write one candidate rule per failure
   test        replay each candidate on SELECT and CONTROL, keep only the rules that earn it
   experiment  learn, test and compare memories on TEST, for every pipeline
+  replicate   the whole experiment on another model, in runs/<model>/ (--smoke: a few tasks)
   report      compute results/results.json from what is on disk
   plot        draw the figures from results/results.json
   claude      the confirmation run on a Claude model through `claude -p`
@@ -16,6 +17,7 @@ import json
 import sys
 from pathlib import Path
 
+from .models import MODEL_SPEC_HELP, parse_model_spec
 from .rules import read_rules, write_rules
 from .splits import read_jsonl
 
@@ -24,8 +26,16 @@ FAKE_KEYWORDS = {"eu": "thousands dot", "dmy": "day first", "rows": "skip header
                  "posts": "add one post"}
 
 
+def model_spec(spec: str) -> dict:
+    try:
+        return parse_model_spec(spec)
+    except ValueError as e:
+        raise SystemExit(f"rulejury: {e}") from None
+
+
 def make_model(spec: str, tasks_for_fake: list[dict] | None = None):
-    if spec == "fake":
+    s = model_spec(spec)
+    if s["kind"] == "fake":
         from .models import FakeModel
 
         m = FakeModel(FAKE_KEYWORDS, helpful={"dmy", "rows", "days"}, base_pass={"arith", "word"})
@@ -34,8 +44,13 @@ def make_model(spec: str, tasks_for_fake: list[dict] | None = None):
         return m
     from .models import MLXModel
 
-    path = spec.split(":", 1)[1] if spec.startswith("mlx:") else None
-    return MLXModel(path) if path else MLXModel()
+    try:
+        return MLXModel(s["path"], revision=s["revision"], label=s["label"])
+    except ModuleNotFoundError as e:
+        if (e.name or "").startswith("mlx"):
+            raise SystemExit("rulejury: MLX models need mlx-lm (Apple silicon): run `uv sync --extra local "
+                             "--extra dev`. `--model fake` runs without a model.") from None
+        raise
 
 
 def _all_tasks(root: Path) -> list[dict]:
@@ -107,6 +122,18 @@ def cmd_experiment(a):
     print(json.dumps({k: out[k] for k in ("model", "model_calls_this_invocation", "wall_seconds_this_invocation")}))
 
 
+def cmd_replicate(a):
+    from .replicate import default_out, make_workspace, replicate, summary_lines
+
+    root = Path(a.root)
+    label = model_spec(a.model)["label"]
+    out = Path(a.out) if a.out else default_out(root, label, a.smoke)
+    make_workspace(root, out, label, a.smoke)  # before loading a model, so a bad folder fails fast
+    model = make_model(a.model, _all_tasks(out))
+    res = replicate(model, root, out, a.smoke, a.pipelines)
+    print("\n".join(summary_lines(res, out, a.smoke)))
+
+
 def cmd_report(a):
     from .report import build_report
 
@@ -128,7 +155,8 @@ def cmd_claude(a):
 
 
 def main(argv: list[str] | None = None) -> None:
-    ap = argparse.ArgumentParser(prog="rulejury", description="Keep only the agent rules that earn their place.")
+    ap = argparse.ArgumentParser(prog="rulejury", description="Does a model get better by writing rules from its "
+                                 "own mistakes? Run the experiment, or rerun it on your own model.")
     ap.add_argument("--root", default=".", help="project folder holding tasks/, splits/, rules/, results/")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
@@ -138,7 +166,7 @@ def main(argv: list[str] | None = None) -> None:
 
     for name, fn in (("run", cmd_run), ("learn", cmd_learn), ("test", cmd_test), ("experiment", cmd_experiment)):
         p = sub.add_parser(name)
-        p.add_argument("--model", default="mlx", help="'mlx' (default local model), 'mlx:<hf path>' or 'fake'")
+        p.add_argument("--model", default="mlx", help=MODEL_SPEC_HELP)
         p.set_defaults(fn=fn)
         if name == "run":
             p.add_argument("--tasks", required=True)
@@ -159,6 +187,14 @@ def main(argv: list[str] | None = None) -> None:
             p.add_argument("--pipelines", type=int, nargs="+", default=[0, 1, 2])
             p.add_argument("--stop-after", choices=["jury", "evaluate"], default="evaluate")
             p.add_argument("--no-ablation", action="store_true")
+
+    rp = sub.add_parser("replicate", help="rerun the whole experiment on another model, in runs/<model>/")
+    rp.add_argument("--model", default="mlx", help=MODEL_SPEC_HELP)
+    rp.add_argument("--smoke", action="store_true",
+                    help="2 tasks per family per split and 1 run: checks every step in minutes, numbers mean nothing")
+    rp.add_argument("--out", help="folder for this run (default runs/<model label>, or runs/<model label>-smoke)")
+    rp.add_argument("--pipelines", type=int, nargs="+", help="runs to do (default 0 1 2, or 0 with --smoke)")
+    rp.set_defaults(fn=cmd_replicate)
 
     r = sub.add_parser("report")
     r.add_argument("--model-name", default="qwen3-4b-2507-4bit")

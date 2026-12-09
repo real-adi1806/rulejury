@@ -12,3 +12,4 @@ build/
 .coverage
 my/
 tests/.private_terms.txt
+runs/

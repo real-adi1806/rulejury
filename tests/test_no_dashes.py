@@ -4,7 +4,8 @@ file does not contain them either."""
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKIP_DIRS = {".venv", ".git", "__pycache__", ".pytest_cache", ".ruff_cache"}
+# runs/ is the gitignored output of `rulejury replicate` on the reader's own machine; it never ships
+SKIP_DIRS = {".venv", ".git", "__pycache__", ".pytest_cache", ".ruff_cache", "runs"}
 TEXT = {".py", ".md", ".json", ".jsonl", ".toml", ".txt", ".csv", ".cfg", ".yml", ".yaml", ".svg", ""}
 EM, EN = chr(0x2014), chr(0x2013)
 AMP = chr(38)

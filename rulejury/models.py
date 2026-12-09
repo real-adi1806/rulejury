@@ -13,11 +13,32 @@ from .grade import grade
 
 DEFAULT_MLX_MODEL = "mlx-community/Qwen3-4B-Instruct-2507-4bit"
 DEFAULT_MLX_REVISION = "50d4277"
+DEFAULT_MLX_LABEL = "qwen3-4b-2507-4bit"
+MODEL_SPEC_HELP = "'mlx' (Qwen3 4B, pinned), 'mlx:<hugging face path>[@revision]' or 'fake' (no model)"
+
+
+def model_label(path: str, revision: str | None = None) -> str:
+    """Folder-safe name for a model, used to keep each model's stored replies apart."""
+    name = re.sub(r"[^a-z0-9._-]+", "-", path.rstrip("/").rsplit("/", 1)[-1].lower()).strip("-.") or "model"
+    return f"{name}-{re.sub(r'[^a-z0-9]+', '', revision.lower())[:12]}" if revision else name
+
+
+def parse_model_spec(spec: str) -> dict:
+    """'fake', 'mlx' (the pinned default), 'mlx:<path>' or 'mlx:<path>@<revision>'."""
+    if spec == "fake":
+        return {"kind": "fake", "label": "fake"}
+    if spec == "mlx":
+        return {"kind": "mlx", "path": DEFAULT_MLX_MODEL, "revision": DEFAULT_MLX_REVISION, "label": DEFAULT_MLX_LABEL}
+    if spec.startswith("mlx:") and spec[4:].strip("@"):
+        path, _, revision = spec[4:].partition("@")
+        if path:
+            return {"kind": "mlx", "path": path, "revision": revision or None, "label": model_label(path, revision)}
+    raise ValueError(f"unknown model {spec!r}; use {MODEL_SPEC_HELP}")
 
 
 class MLXModel:
     def __init__(self, path: str = DEFAULT_MLX_MODEL, revision: str | None = DEFAULT_MLX_REVISION,
-                 batch_size: int = 32, label: str = "qwen3-4b-2507-4bit"):
+                 batch_size: int = 32, label: str = DEFAULT_MLX_LABEL):
         from mlx_lm import load
 
         self.path, self.revision, self.batch_size, self.name = path, revision, batch_size, label
