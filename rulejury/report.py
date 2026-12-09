@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from collections import Counter
 from datetime import UTC, datetime
 from pathlib import Path
 
@@ -11,7 +12,7 @@ import numpy as np
 
 from .experiment import arm_memories, load_sets
 from .runner import Store, memory_key
-from .splits import TEST_SEEDS, verify_splits
+from .splits import verify_splits
 from .stats import paired_bootstrap, rate
 from .tasks import CONTROL_FAMILIES, RULE_FAMILIES, TEST_ONLY_TEMPLATE
 
@@ -98,6 +99,10 @@ def pooled_report(test: list[dict], store: Store, root: Path, pipelines: list[in
         b = paired_bootstrap(x.tolist(), [0.0] * len(x), seed=11)
         return {"rate": b["diff"], "lo": b["lo"], "hi": b["hi"], "n": b["n"]}
 
+    def fam_idx(f):
+        return [i for i, t in enumerate(test) if t["family"] == f]
+
+    families = RULE_FAMILIES + CONTROL_FAMILIES
     return {
         "pipelines": pipelines,
         "arms": {"none": {"all": m(none), "trap_families": m(none, trap), "control_families": m(none, ~trap)},
@@ -106,9 +111,16 @@ def pooled_report(test: list[dict], store: Store, root: Path, pipelines: list[in
         "diffs": {"tested_minus_none": paired_bootstrap(tested.tolist(), none.tolist(), seed=21),
                   "tested_minus_naive": paired_bootstrap(tested.tolist(), naive.tolist(), seed=22),
                   "naive_minus_none": paired_bootstrap(naive.tolist(), none.tolist(), seed=23)},
-        "by_family": {f: {a: float(np.mean(v[[i for i, t in enumerate(test) if t["family"] == f]]))
+        "by_family": {f: {a: float(np.mean(v[fam_idx(f)]))
                           for a, v in (("none", none), ("naive", naive), ("tested", tested))}
-                      for f in RULE_FAMILIES + CONTROL_FAMILIES},
+                      for f in families},
+        # Paired bootstrap per family (30 TEST tasks each). Ten families, so expect about one
+        # interval in twenty to miss zero by chance; no correction for multiple comparisons.
+        "by_family_diffs": {f: {"naive_minus_none": paired_bootstrap(naive[fam_idx(f)].tolist(),
+                                                                     none[fam_idx(f)].tolist(), seed=31),
+                                "tested_minus_none": paired_bootstrap(tested[fam_idx(f)].tolist(),
+                                                                      none[fam_idx(f)].tolist(), seed=32)}
+                            for f in families},
     }
 
 
@@ -189,7 +201,8 @@ def build_report(root: Path, model_name: str = "qwen3-4b-2507-4bit") -> dict:
         "model": {"name": model_name, **MODEL_CREDIT.get(model_name, {})},
         "splits": {"written_utc": spec["written_utc"],
                    "splits_json_sha256": hashlib.sha256((root / "splits" / "splits.json").read_bytes()).hexdigest(),
-                   "sizes": {k: v["n"] for k, v in spec["files"].items()}, "test_seeds_per_family": len(TEST_SEEDS),
+                   "sizes": {k: v["n"] for k, v in spec["files"].items()},
+                   "test_seeds_per_family": max(Counter(t["family"] for t in test).values()),
                    "keep_rule": spec["keep_rule"]},
         "compute": {"jury_phase_calls": jury_meta.get("model_calls_this_invocation"),
                     "jury_phase_seconds": jury_meta.get("wall_seconds_this_invocation"),

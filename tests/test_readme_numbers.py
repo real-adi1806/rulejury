@@ -24,6 +24,32 @@ def test_headline_numbers_come_from_results():
     for arm in ("none", "naive", "tested"):
         a = c["stages"]["main"]["arms"][arm]["all"]
         assert f"{a['k']}/{a['n']}" in readme and f"{a['rate'] * 100:.1f}%" in readme
+    x = c["stages"]["main"]["diffs"]["tested_minus_none"]
+    assert f"{x['diff'] * 100:+.1f} points, 95% CI {x['lo'] * 100:+.1f} to {x['hi'] * 100:+.1f}" in readme
+
+
+def test_memory_size_and_family_findings_come_from_results():
+    res = json.loads((ROOT / "results" / "results.json").read_text())
+    readme = " ".join((ROOT / "README.md").read_text().split())
+    h = res["headline"]
+    for key in ("tokens_naive_per_pipeline", "tokens_tested_per_pipeline"):
+        assert f"{min(h[key])} to {max(h[key])}" in readme, key
+    assert f"{int(h['size_ratio_rules'])} times fewer rules and {round(h['size_ratio_tokens'])} times fewer tokens" in readme
+    fams, diffs = res["pooled"]["by_family"], res["pooled"]["by_family_diffs"]
+    # the families the findings name, as "from A% to B% (+D points, 95% CI L to H)"
+    cited = [("posts", "naive"), ("nulls", "naive"), ("dmy", "naive"), ("eu", "naive"), ("buried", "naive"),
+             ("units", "naive"), ("units", "tested"), ("days", "tested"), ("arith", "tested")]
+    for fam, arm in cited:
+        d = diffs[fam][f"{arm}_minus_none"]
+        text = (f"from {fams[fam]['none'] * 100:.1f}% to {fams[fam][arm] * 100:.1f}% ({d['diff'] * 100:+.1f} points, "
+                f"95% CI {d['lo'] * 100:+.1f} to {d['hi'] * 100:+.1f})")
+        assert text in readme, (fam, arm, text)
+    misses = sum(d["lo"] > 0 or d["hi"] < 0 for f in diffs.values() for d in f.values())
+    assert f"{misses} of the {2 * len(diffs)} per-family intervals" in readme
+    for fam, d in diffs.items():  # the per-family table
+        row = " | ".join(f"{d[k]['diff'] * 100:+.1f} ({d[k]['lo'] * 100:+.1f} to {d[k]['hi'] * 100:+.1f})"
+                         for k in ("naive_minus_none", "tested_minus_none"))
+        assert f"| {fams[fam]['tested'] * 100:.1f}% | {row} |" in readme, fam
 
 
 EMAIL = re.compile(r"[A-Za-z0-9_.+-]+@[A-Za-z0-9-]+\.[A-Za-z0-9.]+")
@@ -46,7 +72,8 @@ def test_no_home_paths_or_personal_details_in_pushable_files():
     hits = []
     for p in ROOT.rglob("*"):
         parts = set(p.relative_to(ROOT).parts)
-        if p.is_file() and not parts & {".git", ".venv", "__pycache__", ".pytest_cache", ".ruff_cache"} and p.suffix in {
+        # runs/ is the gitignored output of `rulejury replicate` (it can hold a local model path)
+        if p.is_file() and not parts & {".git", ".venv", "__pycache__", ".pytest_cache", ".ruff_cache", "runs"} and p.suffix in {
                 ".py", ".md", ".json", ".jsonl", ".csv", ".toml", ".txt", ""}:
             if p.name in {"test_readme_numbers.py", ".private_terms.txt"}:
                 continue

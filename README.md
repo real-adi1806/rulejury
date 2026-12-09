@@ -1,17 +1,77 @@
 # rulejury
 
-An agent turns its own mistakes into one-line rules, and rulejury deletes every rule that does not fix
-mistakes on fresh tasks without breaking unrelated ones. Agent memory usually only grows; this repo tests
-whether keeping only rules with evidence is worth doing.
+A controlled experiment, and the harness to rerun it on your own model. The question: does an agent
+get better by writing one-line rules from its own mistakes?
 
 [![tests](https://github.com/real-adi1806/rulejury/actions/workflows/tests.yml/badge.svg)](https://github.com/real-adi1806/rulejury/actions/workflows/tests.yml) [![licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
+**Answer for Qwen3 4B: no.** Over three independent runs on 300 held-out tasks it passed 55.3% with
+no memory, 55.4% with every rule it wrote and 56.1% with only the rules that passed a test, and every
+paired 95% interval includes zero.
+
 ![TEST pass rate per memory](figures/headline.png)
 
-**Result (a null one):** testing each rule left the agent's memory with 14 times fewer rules, and no better. A local 4B model
-wrote 19 rules from its own mistakes in each of three runs; the jury kept 1, 2 and 1 of them. On 300
-tasks nobody had seen, the tested memory scored 56.1%, keeping every rule scored 55.4% and no memory
-at all scored 55.3%. All three differences are under 1 point, and each 95% interval includes zero.
+The harness asks the same question of another model. It collects the model's mistakes on TRAIN
+tasks, has the model write one rule per mistake, tests each rule alone on fresh tasks before keeping
+it, then compares no memory, every rule and the tested rules on TEST tasks that no earlier step has
+seen. Code grades every answer. `rulejury replicate --model mlx:<hugging face path> --smoke` runs
+the whole path on 20 TEST tasks, in about three minutes for the 4B model here
+([details](#run-it-on-your-own-model)).
+
+## What the experiment found
+
+Every number below is read from the file named after it; `uv run rulejury report` rebuilds
+`results/results.json` from the stored replies. Here the agent is a 4B model answering one short
+data task at a time.
+
+1. **Testing each rule shrank memory from 57 rules to 4, with no measurable loss.** Of 57 rules
+   written across the three runs (19 per run, 352 to 383 prompt tokens), the per-rule test kept 1, 2
+   and 1 of them (40 to 47 tokens): 14 times fewer rules and 8 times fewer tokens. Tested memory
+   against every rule: +0.7 points (95% CI -2.9 to +4.2), so a loss of up to 2.9 points is not ruled
+   out. Tested against no memory: +0.8 points (-3.3 to +4.8). Every rule against no memory: +0.1
+   points (-4.6 to +4.8). Source: `headline` in [`results/results.json`](results/results.json).
+2. **Rules moved single task families a lot, in both directions, and the moves cancelled out.**
+   Keeping every rule raised fence posts from 46.7% to 71.1% (+24.4 points, 95% CI +6.7 to +43.3),
+   nulls from 20.0% to 38.9% (+18.9 points, 95% CI +7.8 to +31.1) and day/month dates from 76.7% to
+   85.6% (+8.9 points, 95% CI +2.2 to +17.8). It lowered European numbers from 66.7% to 50.0% (-16.7
+   points, 95% CI -31.1 to -3.3), the buried unit note from 13.3% to 0.0% (-13.3 points, 95% CI -26.7
+   to -3.3) and mixed units from 86.7% to 75.6% (-11.1 points, 95% CI -22.2 to -2.2). Each family is
+   30 TEST tasks. 9 of the 20 per-family intervals in the [table](#per-family) miss zero, where about
+   1 would by chance if nothing moved (no correction for multiple comparisons). Source:
+   `pooled.by_family` and `pooled.by_family_diffs` in [`results/results.json`](results/results.json).
+3. **Rules act on tasks they do not name.** The tested memories held no rule about mixed units,
+   inclusive days or plain arithmetic, yet moved them from 86.7% to 66.7% (-20.0 points, 95% CI -32.2
+   to -10.0), from 70.0% to 84.4% (+14.4 points, 95% CI +1.1 to +28.9) and from 66.7% to 78.9% (+12.2
+   points, 95% CI +2.2 to +24.4). Each kept rule, alone in memory, had gained 2 to 4 of its 10 SELECT
+   tasks; on TEST it moved its own family by -1 to +6 of 30 and the other 270 tasks by -8 to +15. A
+   one-sentence note shifts a small model's answers on unrelated tasks about as much as on the tasks
+   it was written for, and the 34 CONTROL tasks per rule did not catch that. This is the likely
+   reason the test could not pick winners. Source: `kept_rule_transfer` in
+   [`results/results.json`](results/results.json).
+4. **The test is not fooled by irrelevant rules.** Replayed on another family's SELECT tasks, none of
+   the 57 rules passed the +2 gate (gains -3 to +1). This check was added after the main results.
+   Source: [`results/placebo_gate.json`](results/placebo_gate.json).
+5. **On Claude Haiku 5.5: 92.8%, 96.1% and 97.2%, and the gap is not the rule doing its job.** On 180
+   TEST tasks (56 `claude -p` sessions), no memory passed 167/180 (92.8%), every rule 173/180 (96.1%)
+   and tested memory 175/180 (97.2%). Tested minus none is +4.4 points, 95% CI +0.0 to +8.9: the lower
+   end is exactly zero. The one rule in that tested memory is about fence posts, which Haiku answered
+   20 of 20 under every memory. Most misses came from a few sessions in which Haiku answered without
+   working (under 100 output tokens, no thinking): 12 of 13 misses with no memory in 3 sessions, 7 of 7
+   with every rule in 2, and 2 of 5 with tested memory in 1. The 10 tasks in a session share one
+   reply. Source: [`results/claude/summary.json`](results/claude/summary.json) and
+   [`results/claude/replies.jsonl`](results/claude/replies.jsonl).
+
+### What this does not show
+
+- It is one small model (Qwen3 4B, 4-bit, greedy decoding, answers only, no working shown). A larger
+  model, or one allowed to reason, may use rules differently. The Haiku cross-check is one run, with
+  the small model's rules carried over.
+- The tasks are synthetic: eight short data traps and two controls, generated from seeds and tuned
+  so this model failed often. Multi-step or tool-using agents were not tried.
+- It does not show that rule memory never helps. It shows that here, rules a model wrote from its
+  own mistakes did not help overall, and that a 10-task SELECT test plus a 34-task CONTROL check
+  could not tell which rules would.
+- The intervals cover which tasks were drawn, not decoding noise or prompt wording.
 
 ## Install
 
@@ -19,16 +79,59 @@ at all scored 55.3%. All three differences are under 1 point, and each 95% inter
 git clone https://github.com/real-adi1806/rulejury && cd rulejury && uv sync --extra dev
 ```
 
-Needs [uv](https://docs.astral.sh/uv/) and Python 3.12 (uv fetches it). Re-running the local model
-also needs `--extra local` (mlx-lm; the runs here were on Apple silicon and nothing else was tried); the quickstart works without it.
+Needs [uv](https://docs.astral.sh/uv/) and Python 3.12 (uv fetches it). Running a model also needs
+`--extra local` (mlx-lm, so Apple silicon; nothing else was tried). Rebuilding the numbers works
+without it.
 
-## Quickstart
+## Run it on your own model
 
-Rebuild the result numbers in this README from the stored replies. No model, no network, a few seconds:
+```sh
+uv sync --extra local --extra dev
+uv run rulejury replicate --model mlx:<hugging face path> --smoke   # 1 run, 20 TEST tasks
+uv run rulejury replicate --model mlx:<hugging face path>           # the full design, 3 runs, 300 TEST tasks
+```
+
+`replicate` copies the frozen task files into `runs/<model>/`, then runs learn, test and the TEST
+comparison exactly as in the main experiment and writes the same `results.json` there. It never
+reads or changes `results/`. An interrupted run resumes from the replies on disk. `--smoke` keeps 2
+tasks per family in each split and does one run: it checks that every step works, and its numbers
+mean nothing. Real output of a smoke run, on the model from the results above named by path:
+
+```
+$ uv run rulejury replicate --model mlx:mlx-community/Qwen3-4B-Instruct-2507-4bit@50d4277 --smoke
+model qwen3-4b-instruct-2507-4bit-50d4277: 1 run(s), 20 TEST tasks, 189.7 s
+smoke test: this checks that every step runs; too few tasks for the numbers to mean anything
+rules written per run [11], kept [0], tokens [217] -> [0]
+run 0: no memory 12/20, every rule 14/20, tested rules 12/20
+tested minus none: +0.0 points (95% CI +0.0 to +0.0)
+tested minus naive: -10.0 points (95% CI -30.0 to +10.0)
+naive minus none: +10.0 points (95% CI -10.0 to +30.0)
+all numbers: runs/qwen3-4b-instruct-2507-4bit-50d4277-smoke/results/results.json
+```
+
+That run sent 214 model calls on an Apple silicon Mac that was running another GPU job at the time.
+The full design sent 2,517 calls for learning and testing rules and 2,700 for the TEST comparison
+on Qwen3 4B; another model writes a different number of rules, so its count will differ.
+
+The `--model` flag:
+
+- `mlx` (the default): `mlx-community/Qwen3-4B-Instruct-2507-4bit` at revision `50d4277`, the model
+  behind every result above.
+- `mlx:<hugging face path>`, optionally `@<revision>`: another MLX chat model. Each model's replies
+  are stored apart, under a name made from its path. Only the Qwen3 4B model has been run this way.
+- `fake`: no model, a stand-in the tests use. `uv run rulejury replicate --model fake --smoke` checks
+  the plumbing on any machine in about a second.
+
+The tasks were tuned so that Qwen3 4B fails often. A stronger model may make too few TRAIN mistakes
+to write many rules from (Haiku passed 92.8% with no memory).
+
+## Rebuild the numbers from the stored replies
+
+No model, no network, a few seconds:
 
 ```sh
 uv run rulejury report     # rewrites results/results.json (only generated_utc changes) and prints its headline block
-uv run pytest              # 42 tests, including one that checks this README against results.json
+uv run pytest              # 49 tests, including one that checks this README against results.json
 ```
 
 First lines of the real output of `uv run rulejury report`:
@@ -46,38 +149,12 @@ First lines of the real output of `uv run rulejury report`:
   "hi": 0.04777777777777777,
 ```
 
-## What we found (8 Dec 2026, Qwen3 4B 4-bit, 300 TEST tasks, three independent runs)
+## Full results (8 Dec 2026)
 
-- **Same score, much smaller memory.** Tested memory held 4 of the 57 rules written across the three
-  runs (40 to 47 prompt tokens against 352 to 383 for keeping everything, 8 times fewer). On TEST it
-  scored 56.1% against 55.4% for naive memory and 55.3% for no memory. Tested minus naive: +0.7
-  points (95% CI -2.9 to +4.2). Tested minus none: +0.8 points (-3.3 to +4.8). Naive minus none:
-  +0.1 points (-4.6 to +4.8).
-- **Naive memory did not help either.** Keeping every rule the model wrote changed nothing overall. It
-  helped some families (fence posts 46.7% to 71.1%, nulls 20.0% to 38.9%) and hurt others
-  (European numbers 66.7% to 50.0%, mixed units 86.7% to 75.6%).
-- **Why the jury could not win: a rule moves everything.** Each kept rule had gained 2 to 4 of its 10
-  SELECT tasks. Alone in memory on TEST, the same rules moved their own family by -1 to +6 of 30,
-  and moved the other 270 TEST tasks by -8 to +15. A one-sentence note shifts a small model's
-  answers on unrelated tasks about as much as on the tasks it was written for, and 34 CONTROL tasks
-  are too few to see that.
-- **The gate is not fooled by irrelevant rules.** Replayed on another family's SELECT tasks, none of
-  the 57 rules passed the +2 gate (gains -3 to +1). This check was added after the main results.
-- **Claude Haiku 5.5, as a cross-check (56 `claude -p` sessions):** on 180 TEST tasks, no memory
-  92.8%, naive 96.1%, tested 97.2% (tested minus none +4.4 points, 95% CI +0.0 to +8.9). But the one
-  rule in that tested memory is about fence posts, which Haiku answered 20 of 20 in every arm. So the
-  gap is not that rule at work, and it is not clear evidence for any memory. Most misses came from a
-  few sessions in which Haiku answered without working (under 100 output tokens, no thinking): 12 of
-  13 misses with no memory in 3 sessions, 7 of 7 with naive memory in 2, and 2 of 5 with tested memory
-  in 1. The 10 tasks in a session share one reply.
-
-## Results
-
-All numbers are read from [`results/results.json`](results/results.json), which `rulejury report`
-writes from the stored replies. Pass rates from a single run, and Claude's, use Wilson 95%
-intervals. Pooled rows average the three runs per task first, so their intervals are 95% bootstrap
-intervals over the 300 TEST tasks, as are all paired differences (10,000 resamples; 180 tasks for
-Claude).
+All numbers are read from [`results/results.json`](results/results.json). Pass rates from a single
+run, and Claude's, use Wilson 95% intervals. Pooled rows average the three runs per task first, so
+their intervals are 95% bootstrap intervals over the 300 TEST tasks, as are all paired differences
+(10,000 resamples; 180 tasks for Claude).
 
 ### Local model, pooled over the three runs
 
@@ -99,7 +176,7 @@ On the 100 TEST tasks written in a wording used only in TEST, tested memory pass
 against 65 for no memory. That subset is small, so treat it as a hint that the rules travel badly
 to new wording, not as a result.
 
-### What the jury did, and what happened later
+### What the rule test did
 
 ![Real rules, kept and deleted, with the evidence](figures/rules.png)
 
@@ -123,21 +200,21 @@ run 1 without rows-2, 187 (-4.0, CI -8.3 to +0.3); run 2 without posts-3, 166 (+
 
 ![Per family](figures/families.png)
 
-| Family | What the trap is | No memory | Naive | Tested |
-|---|---|---|---|---|
-| eu | semicolon CSV, `1.250` means 1250 | 66.7% | 50.0% | 65.6% |
-| dmy | dates are day/month, one date gives it away | 76.7% | 85.6% | 80.0% |
-| rows | CSV with a comment line, header and TOTAL line | 40.0% | 33.3% | 28.9% |
-| units | add kg and g (km and m, L and ml) | 86.7% | 75.6% | 66.7% |
-| nulls | mean of a JSON field with nulls | 20.0% | 38.9% | 27.8% |
-| buried | a note mid-list says totals go in pence or cents | 13.3% | 0.0% | 6.7% |
-| days | count days with both ends included | 70.0% | 62.2% | 84.4% |
-| posts | a post at each end of a fence | 46.7% | 71.1% | 54.4% |
-| arith | control, never gets rules | 66.7% | 71.1% | 78.9% |
-| word | control, never gets rules | 66.7% | 66.7% | 67.8% |
+Differences are in points against no memory, with paired 95% bootstrap intervals over the 30 TEST
+tasks of each family.
 
-The tested memories never held a "days" rule, yet scored 84.4% there against 70.0% with no memory:
-another sign that a rule's effect is not limited to the tasks it names.
+| Family | What the trap is | No memory | Naive | Tested | Naive minus none | Tested minus none |
+|---|---|---|---|---|---|---|
+| eu | semicolon CSV, `1.250` means 1250 | 66.7% | 50.0% | 65.6% | -16.7 (-31.1 to -3.3) | -1.1 (-15.6 to +12.2) |
+| dmy | dates are day/month, one date gives it away | 76.7% | 85.6% | 80.0% | +8.9 (+2.2 to +17.8) | +3.3 (-4.4 to +13.3) |
+| rows | CSV with a comment line, header and TOTAL line | 40.0% | 33.3% | 28.9% | -6.7 (-25.6 to +12.2) | -11.1 (-28.9 to +5.6) |
+| units | add kg and g (km and m, L and ml) | 86.7% | 75.6% | 66.7% | -11.1 (-22.2 to -2.2) | -20.0 (-32.2 to -10.0) |
+| nulls | mean of a JSON field with nulls | 20.0% | 38.9% | 27.8% | +18.9 (+7.8 to +31.1) | +7.8 (-2.2 to +16.7) |
+| buried | a note mid-list says totals go in pence or cents | 13.3% | 0.0% | 6.7% | -13.3 (-26.7 to -3.3) | -6.7 (-20.0 to +4.5) |
+| days | count days with both ends included | 70.0% | 62.2% | 84.4% | -7.8 (-23.3 to +7.8) | +14.4 (+1.1 to +28.9) |
+| posts | a post at each end of a fence | 46.7% | 71.1% | 54.4% | +24.4 (+6.7 to +43.3) | +7.8 (-5.6 to +21.1) |
+| arith | control, never gets rules | 66.7% | 71.1% | 78.9% | +4.4 (-11.1 to +18.9) | +12.2 (+2.2 to +24.4) |
+| word | control, never gets rules | 66.7% | 66.7% | 67.8% | +0.0 (-10.0 to +10.0) | +1.1 (-8.9 to +11.1) |
 
 ### Claude Haiku 5.5 (cross-check)
 
@@ -176,7 +253,8 @@ TEST tasks, never seen by any step above:  no memory  vs  naive  vs  tested memo
    SELECT tasks and loses at most 1 of 34 CONTROL tasks, both against the cached no-memory replies.
    These thresholds were written into `splits/splits.json` before any run.
 4. `experiment` runs all of this three times on disjoint TRAIN sets, then answers the 300 TEST tasks
-   under each memory, plus each tested memory with one rule removed.
+   under each memory, plus each tested memory with one rule removed. `replicate` does the same for
+   another model in a folder of its own.
 5. `report` and `plot` compute every number and figure from what is on disk. Code grades every answer;
    no model grades anything.
 
@@ -205,10 +283,9 @@ uv run rulejury test --rules my/candidates.md --select tasks/select.jsonl --cont
 uv run rulejury run --tasks tasks/test.jsonl --rules my/tested.md --phase evaluate
 ```
 
-`--model mlx` (the default) loads `mlx-community/Qwen3-4B-Instruct-2507-4bit` at revision `50d4277`;
-`--model mlx:<hugging face path>` loads another MLX model; `--model fake` is a stand-in used by the
-tests. Replies are stored under `results/raw/`, one file per model and memory, so reruns resume and
-the no-memory replies are computed once.
+Every command takes the same `--model` flag as `replicate`. Replies are stored under
+`results/raw/<model>/`, one file per memory, so reruns resume and the no-memory replies are
+computed once.
 
 ### Reproduce the numbers above
 
@@ -231,21 +308,20 @@ sessions past `--max-sessions` (80 here).
 
 ## Limits
 
-- One small local model, 4-bit, greedy decoding, answers only (no working shown). A model allowed to
-  reason, or a larger one, may use rules differently; the Haiku cross-check is one run.
-- The tasks are synthetic and were tuned on a separate probe
-  range (seeds 9000 and up, never in any split) so the model failed often enough. Families the
-  model already passed almost always in that probe were dropped (picking the largest decimal, JSON
-  with a number in words, age from a birth date); the probe output for them is not shipped.
+- The tasks were tuned on a separate probe range (seeds 9000 and up, never in any split) so the
+  model failed often enough. Families the model already passed almost always in that probe were
+  dropped (picking the largest decimal, JSON with a number in words, age from a birth date); the
+  probe output for them is not shipped.
 - 10 SELECT and 34 CONTROL tasks per rule, thresholds fixed in advance and never tuned. A bigger
   CONTROL set might have caught the side effects; it was not tried.
-- Answers are deterministic, so "three samples per cell" means three runs of learn and jury on
-  disjoint TRAIN tasks; the no-memory arm is one run. Intervals cover which tasks were drawn, not
-  decoding noise or prompt wording.
+- Answers are deterministic, so "three samples per cell" means three runs of learn and test on
+  disjoint TRAIN tasks; the no-memory arm is one run.
 - Prompts that share a memory share a precomputed key-value cache; this gave identical replies to
   the uncached path on the sample of prompts checked during the build (not shipped), not on every prompt.
 - On Claude, the memories are the local model's rules from run 0, tasks are answered 10 to a session,
   and the run-0 tested memory holds a single rule about a family Haiku never failed.
+- `replicate` runs MLX models only, so Apple silicon. `--model fake` runs anywhere but tests only the
+  plumbing.
 - Not tried: rules written by a stronger model, retrieving only the rules relevant to a task,
   merging duplicate rules, longer TRAIN sets, multi-step or tool-using agents.
 

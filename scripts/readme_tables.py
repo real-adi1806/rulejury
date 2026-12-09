@@ -49,10 +49,12 @@ for p, rep in sorted(r["pipelines"].items()):
               f"tested minus this {pts(a['tested_minus_this'])}")
 
 print("\n### Per family (TEST, mean of runs)\n")
-print("| Family | No memory | Naive | Tested |")
-print("|---|---|---|---|")
+print("| Family | No memory | Naive | Tested | Naive minus none | Tested minus none |")
+print("|---|---|---|---|---|---|")
 for fam, v in P["by_family"].items():
-    print(f"| {fam} | {pct(v['none'])} | {pct(v['naive'])} | {pct(v['tested'])} |")
+    fd = P["by_family_diffs"][fam]
+    print(f"| {fam} | {pct(v['none'])} | {pct(v['naive'])} | {pct(v['tested'])} | "
+          f"{pts(fd['naive_minus_none'])} | {pts(fd['tested_minus_none'])} |")
 
 if "claude" in r:
     c = r["claude"]; m = c["stages"]["main"]

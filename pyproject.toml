@@ -1,7 +1,7 @@
 [project]
 name = "rulejury"
 version = "0.1.0"
-description = "Agent memory that keeps only the rules that earn their place: write rules from mistakes, replay each one, delete the ones that do not help."
+description = "A controlled experiment and its harness: does an agent get better by writing rules from its own mistakes? Rerun it on your own model."
 readme = "README.md"
 requires-python = ">=3.12,<3.13"
 license = { text = "MIT" }
