@@ -109,7 +109,7 @@ naive minus none: +10.0 points (95% CI -10.0 to +30.0)
 all numbers: runs/qwen3-4b-instruct-2507-4bit-50d4277-smoke/results/results.json
 ```
 
-That run sent 214 model calls on an Apple silicon Mac that was running another GPU job at the time.
+That run sent 214 model calls in its test phase on an Apple silicon Mac that was running another GPU job at the time.
 The full design sent 2,517 calls for learning and testing rules and 2,700 for the TEST comparison
 on Qwen3 4B; another model writes a different number of rules, so its count will differ.
 
